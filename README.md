@@ -150,6 +150,7 @@ public sealed class RakeshKumar : SeniorEngineer
 > Built in 2026 — every one offline-capable and secured with AES-256.
 
 <p align="center">
+  <a href="https://github.com/ThakurRakesh/VastukarStudio"><img src="./assets/projects/vastukar-studio.svg" width="49%" alt="Vastukar Studio — offline architecture app with AutoCAD-style 2D, animated 3D BIM, AI agents, BOQ and Vastu"/></a>
   <a href="https://github.com/ThakurRakesh/AIInterviewCoach"><img src="./assets/projects/ai-interview-coach.svg" width="49%" alt="AI Interview Coach"/></a>
   <a href="https://github.com/ThakurRakesh/customLLMStudio"><img src="./assets/projects/custom-llm-studio.svg" width="49%" alt="Custom LLM Studio"/></a>
   <a href="https://github.com/ThakurRakesh/OfflineAgentPlatform"><img src="./assets/projects/offline-agent-platform.svg" width="49%" alt="Offline Agent Platform"/></a>
