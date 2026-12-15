@@ -156,7 +156,7 @@ public sealed class RakeshKumar : SeniorEngineer
   <a href="https://github.com/ThakurRakesh/Ledgerly-Estates"><img src="./assets/projects/ledgerly-estates.svg" width="49%" alt="Ledgerly Estates"/></a>
   <a href="https://github.com/ThakurRakesh/PureDraft"><img src="./assets/projects/puredraft.svg" width="49%" alt="PureDraft"/></a>
   <a href="https://github.com/ThakurRakesh/Polyverba"><img src="./assets/projects/polyverba.svg" width="49%" alt="Polyverba"/></a>
-  <a href="https://github.com/ThakurRakesh/VastukarStudio"><img src="./assets/projects/vastukar-studio.svg" width="49%" alt="Vastukar Studio — offline architecture app with AutoCAD-style 2D, animated 3D BIM, AI agents, BOQ and Vastu"/></a>
+  <a href="https://github.com/ThakurRakesh/ArchiPlan"><img src="./assets/projects/archiplan.svg" width="49%" alt="ArchiPlan — offline architecture app with AutoCAD-style 2D, animated 3D BIM, AI agents, BOQ and Vastu"/></a>
   <a href="https://github.com/ThakurRakesh/SkillHub.ai"><img src="./assets/projects/skillhub.svg" width="49%" alt="SkillHub.ai"/></a>
   <a href="https://github.com/ThakurRakesh/ExamTrail"><img src="./assets/projects/examtrail.svg" width="49%" alt="ExamTrail"/></a>
   <a href="https://github.com/ThakurRakesh/Blackchamber-X"><img src="./assets/projects/blackchamber-x.svg" width="49%" alt="Blackchamber-X — air-gapped LLM studio"/></a>
@@ -174,7 +174,7 @@ public sealed class RakeshKumar : SeniorEngineer
 | [Ledgerly-Estates](https://github.com/ThakurRakesh/Ledgerly-Estates) | Multi-tenant .NET 10 platform for real-estate operations and compliance (blueprint stage). |
 | [PureDraft](https://github.com/ThakurRakesh/PureDraft) | Offline notes-to-documents app: write plain text, export clean .docx, .md and .pdf on Android and Windows. |
 | [Polyverba](https://github.com/ThakurRakesh/Polyverba) | Game-style language learning for 14+ languages, incl. Indian and ancient ones, with an offline AI tutor. |
-| [VastukarStudio](https://github.com/ThakurRakesh/VastukarStudio) | Offline architecture app: AutoCAD-style 2D, animated 3D BIM, BOQ, estimates and Vastu checks. |
+| [ArchiPlan](https://github.com/ThakurRakesh/ArchiPlan) | Offline architecture app: AutoCAD-style 2D, animated 3D BIM, BOQ, estimates and Vastu checks. |
 | [SkillHub.ai](https://github.com/ThakurRakesh/SkillHub.ai) | 200 AI skills in 20 packs (Instagram, YouTube, LinkedIn, Naukri, Upwork…) in one app and CLI. |
 | [ExamTrail](https://github.com/ThakurRakesh/ExamTrail) | Exam prep for Indian govt exams: 20k questions per exam, mocks, shortcuts and 13 languages. |
 | [Blackchamber-X](https://github.com/ThakurRakesh/Blackchamber-X) | Air-gapped LLM studio and agent platform with clearance-based access control and Ollama/OpenAI/MCP endpoints. |
