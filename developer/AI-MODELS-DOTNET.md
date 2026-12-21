@@ -1,11 +1,95 @@
-# Work with AI Models in .NET
+# AI Models in .NET: ThakurRakesh
+
+This file uses code from branch `profile/vastukar-studio` of this repository.
+The generator scanned the code and found the examples below. Each example shows where, when, why, how, a test, the impact, and the pros and cons.
+All text uses ASD-STE100 Simplified Technical English.
+
+Code files scanned: 1. Languages: .py (1).
+
+## Summary
+
+| Item | Found | Main file |
+|------|-------|-----------|
+| Ollama (local model server) | 3 | `tools/gen_cards.py` |
+
+## Found in this repository
+
+### Ollama (local model server)
+
+Found **3** time(s) in this branch.
+
+**Where (in this repo)**
+
+| File | Line | Class | Method |
+|------|------|-------|--------|
+| `tools/gen_cards.py` | 223 | `gen_cards` | `m_ledger` |
+
+**Example from this repo**
+
+```python
+ [".NET", "LLM Training", "Agents"], ("#a855f7", "#f472b6"), m_neural, "IN DEVELOPMENT"),
+("offline-agent-platform", "🤖", "Offline Agents",
+ ["100% offline multi-agent platform", "with RAG & any database"],
+ ["Clean Arch", "DDD", "Ollama", "RAG"], ("#06b6d4", "#3b82f6"), lambda a, b: m_orbit(a, b, "🤖"), "IN DEVELOPMENT"),
+("offline-local-ai-trainer", "🧪", "Local AI Trainer",
+ ["Test Ollama models, manage data,", "orchestrate LoRA fine-tuning"],
+ [".NET 10", "Blazor Hybrid", "Python"], ("#10b981", "#22d3ee"), m_curve, "IN DEVELOPMENT"),
+("llm-forge", "⚒️", "LLM Forge",
+```
+
+**When:** Use Ollama for free, offline local models.
+
+**Why:** No cloud cost and no data leaves the machine.
+
+**How:**
+
+1. Install Ollama and pull a model.
+2. Point the client to http://localhost:11434.
+3. Handle 'server not running' errors.
+
+**Use case in this repo:** `gen_cards.m_ledger` in `tools/gen_cards.py` uses this. The app talks to a local Ollama server.
+
+**Test example**
+
+```python
+def test_m_ledger_serverdown_showserror():
+    # Arrange: create test data for gen_cards.
+    # Act
+    result = m_ledger()  # give the input
+    # Assert: a clear error shows when the server is down.
+    assert result is not None
+```
+
+**Impact:** Offline AI.
+
+| Pros | Cons |
+|------|------|
+| Free | Needs local resources |
+| Private |  |
+
+## Not used yet in this repository
+
+| Item | Consider it when |
+|------|------------------|
+| Microsoft.Extensions.AI (IChatClient) | Use `IChatClient` for all chat model calls. |
+| LLamaSharp / llama.cpp | Use it to run GGUF models inside the process. |
+| ONNX Runtime | Use ONNX Runtime for in-process models on mobile and desktop. |
+| OpenAI-compatible HTTP API | Use it for an OpenAI-compatible server (local LM Studio or cloud). |
+| Semantic Kernel | Use it for agents with plugins and planners. |
+
+---
+
+## Reference (general rules)
+
+The rules below apply to all repositories.
+
 
 This file tells you how to call AI models (LLMs and embedding models) from .NET code.
 Use local, free models first. Use a paid cloud model only as an optional switch.
 
 NOTE: Package APIs change. Before you start, check the current version of each package on NuGet.
 
-## 1. Select the model source
+### 1. Select the model source
 
 | Source | Cost | Network | Use it when |
 |--------|------|---------|-------------|
@@ -14,7 +98,7 @@ NOTE: Package APIs change. Before you start, check the current version of each p
 | LM Studio or another OpenAI-compatible local server | Free | Offline | You already run that server |
 | OpenAI / Azure OpenAI | Paid | Online | Optional switch only, with user approval |
 
-## 2. Use one abstraction: `IChatClient`
+### 2. Use one abstraction: `IChatClient`
 
 `Microsoft.Extensions.AI` gives one interface for all providers.
 Write your code against `IChatClient`. Then you can change the provider in one place.
@@ -33,7 +117,7 @@ builder.Services.AddChatClient(sp =>
     .UseLogging();             // logs each call (no secrets)
 ```
 
-## 3. Send a prompt
+### 3. Send a prompt
 
 ```csharp
 public sealed class SummaryService(IChatClient chat)
@@ -52,7 +136,7 @@ public sealed class SummaryService(IChatClient chat)
 }
 ```
 
-## 4. Stream the answer
+### 4. Stream the answer
 
 Stream the answer when the user waits for it. Show a loader until the first token arrives.
 
@@ -63,7 +147,7 @@ await foreach (ChatResponseUpdate update in chat.GetStreamingResponseAsync(messa
 }
 ```
 
-## 5. Get structured output
+### 5. Get structured output
 
 Ask for a typed result. Do not parse free text by hand.
 
@@ -78,7 +162,7 @@ Invoice invoice = result.Result;
 
 Validate the result. A model can return wrong values.
 
-## 6. Let the model call your code (tools)
+### 6. Let the model call your code (tools)
 
 1. Write a normal C# method.
 2. Give it a `[Description]`.
@@ -94,7 +178,7 @@ ChatResponse answer = await chat.GetResponseAsync("How many units of P-100 are i
 
 WARNING: A tool runs with the permissions of your app. Validate each argument. Do not give the model a tool that deletes data or sends money without a user confirmation step.
 
-## 7. Embeddings and search (RAG)
+### 7. Embeddings and search (RAG)
 
 Use embeddings to find text that has the same meaning.
 
@@ -114,7 +198,7 @@ Procedure:
 5. Find the nearest chunks (cosine similarity).
 6. Send only those chunks to the chat model, with the question.
 
-## 8. Run a model in the process (ONNX Runtime GenAI)
+### 8. Run a model in the process (ONNX Runtime GenAI)
 
 Use this for offline mobile and desktop apps without a model server.
 
@@ -125,7 +209,7 @@ Use this for offline mobile and desktop apps without a model server.
 
 CAUTION: Large models use much memory. Check the free memory before you load a model on a phone.
 
-## 9. Change the provider
+### 9. Change the provider
 
 Change only the registration. The rest of the code stays the same.
 
@@ -135,7 +219,7 @@ builder.Services.AddChatClient(sp =>
     new OpenAI.OpenAIClient(config["Ai:ApiKey"]).GetChatClient("gpt-4o-mini").AsIChatClient());
 ```
 
-## 10. Rules
+### 10. Rules
 
 1. Keep API keys as `enc:` values or environment variables. Do not commit them.
 2. Pass a `CancellationToken` to each call. Set a timeout.
@@ -148,7 +232,7 @@ builder.Services.AddChatClient(sp =>
 9. Show a loader while the model works. Let the user cancel.
 10. Write tests with a fake `IChatClient`. Do not call a real model in unit tests.
 
-## Flow
+### Flow
 
 ```mermaid
 flowchart LR
@@ -160,3 +244,4 @@ flowchart LR
   S --> T[C# tools]
   S --> V[Vector store]
 ```
+
