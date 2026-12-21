@@ -241,3 +241,8 @@ I'm open to collaborating on **complex architecture, enterprise .NET, offline AI
 <img src="./assets/footer.svg" alt="Footer" width="100%"/>
 
 </div>
+
+
+## Developer Docs
+
+Read [developer/README.md](developer/README.md) for the workflow, coding standards, OOP, SOLID, DSA, memory management, security, design patterns, architecture, and the workflow for each feature. All files use ASD-STE100 Simplified Technical English.
