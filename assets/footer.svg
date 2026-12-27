@@ -1,21 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Rakesh Kumar footer">
-  <defs>
-    <linearGradient id="w" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#7c5cff"/>
-      <stop offset="100%" stop-color="#22d3ee"/>
-    </linearGradient>
-  </defs>
-  <path fill="url(#w)" fill-opacity="0.35">
-    <animate attributeName="d" dur="9s" repeatCount="indefinite"
-      values="M0 60 C200 20 400 100 600 60 C800 20 1000 100 1200 60 V120 H0 Z;
-              M0 60 C200 100 400 20 600 60 C800 100 1000 20 1200 60 V120 H0 Z;
-              M0 60 C200 20 400 100 600 60 C800 20 1000 100 1200 60 V120 H0 Z"/>
-  </path>
-  <path fill="url(#w)" fill-opacity="0.75">
-    <animate attributeName="d" dur="6s" repeatCount="indefinite"
-      values="M0 80 C250 50 450 110 650 80 C850 50 1050 110 1200 80 V120 H0 Z;
-              M0 80 C250 110 450 50 650 80 C850 110 1050 50 1200 80 V120 H0 Z;
-              M0 80 C250 50 450 110 650 80 C850 50 1050 110 1200 80 V120 H0 Z"/>
-  </path>
-  <text x="600" y="108" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#ffffff" letter-spacing="3">RAKESH KUMAR · BUILDING SECURE, OFFLINE-FIRST SOFTWARE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 250 1200 150" role="img" aria-label="Rakesh Kumar, building secure, offline-first software">
+<defs>
+  <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d0f22"/><stop offset="1" stop-color="#d3213f"/></linearGradient>
+  <clipPath id="c"><rect y="250" width="1200" height="150" rx="22"/></clipPath>
+  <style>.ember { animation: ember 9s linear infinite; } @keyframes ember { 0% { opacity: 0; } 15% { opacity: .9; } 100% { transform: translate(20px,-140px); opacity: 0; } } @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+</defs>
+<g clip-path="url(#c)">
+  <rect y="250" width="1200" height="150" fill="url(#f)"/>
+  <path d="M-20 400 L-110 289 L-37 326 L39 293 L132 330 L250 276 L331 327 L415 290 L488 324 L616 274 L735 329 L814 287 L921 328 L1043 273 L1115 327 L1225 282 L1303 326 L1220 400 Z" fill="#8d1228"/><path d="M-20 400 L-90 312 L11 354 L81 313 L166 356 L266 320 L342 354 L419 327 L490 356 L546 329 L634 352 L717 321 L789 357 L854 322 L919 354 L988 323 L1082 352 L1166 313 L1226 351 L1220 400 Z" fill="#5a0a1b"/><path d="M-20 400 L-80 351 L-2 372 L61 357 L131 371 L213 349 L307 374 L401 359 L463 375 L548 354 L641 374 L728 356 L786 373 L840 355 L934 372 L983 359 L1039 374 L1104 356 L1157 375 L1225 357 L1276 371 L1220 400 Z" fill="#22050d"/><circle class="ember" cx="316" cy="374" r="2.1" fill="#ffb25e" style="animation-duration:9.8s;animation-delay:-3.2s"/><circle class="ember" cx="82" cy="399" r="1.2" fill="#ff6b57" style="animation-duration:9.7s;animation-delay:-6.3s"/><circle class="ember" cx="420" cy="352" r="1.9" fill="#ff6b57" style="animation-duration:7.7s;animation-delay:-0.3s"/><circle class="ember" cx="872" cy="354" r="1.8" fill="#ffb25e" style="animation-duration:10.5s;animation-delay:-5.3s"/><circle class="ember" cx="74" cy="367" r="1.1" fill="#ffb25e" style="animation-duration:7.8s;animation-delay:-6.0s"/><circle class="ember" cx="864" cy="306" r="2.6" fill="#ff6b57" style="animation-duration:7.0s;animation-delay:-4.0s"/><circle class="ember" cx="1176" cy="383" r="1.7" fill="#ffd9a0" style="animation-duration:12.3s;animation-delay:-9.2s"/><circle class="ember" cx="1022" cy="373" r="1.7" fill="#ffb25e" style="animation-duration:9.0s;animation-delay:-3.0s"/><circle class="ember" cx="975" cy="353" r="2.4" fill="#ffd9a0" style="animation-duration:10.5s;animation-delay:-2.3s"/><circle class="ember" cx="559" cy="363" r="1.6" fill="#ffb25e" style="animation-duration:8.7s;animation-delay:-7.5s"/><circle class="ember" cx="583" cy="305" r="2.7" fill="#ff6b57" style="animation-duration:10.7s;animation-delay:-9.6s"/><circle class="ember" cx="271" cy="307" r="2.4" fill="#ffb25e" style="animation-duration:7.9s;animation-delay:-5.4s"/><circle class="ember" cx="961" cy="349" r="2.0" fill="#ffb25e" style="animation-duration:11.2s;animation-delay:-9.0s"/><circle class="ember" cx="442" cy="332" r="2.7" fill="#ffb25e" style="animation-duration:6.1s;animation-delay:-2.4s"/><circle class="ember" cx="790" cy="325" r="2.6" fill="#ffb25e" style="animation-duration:9.9s;animation-delay:-6.6s"/><circle class="ember" cx="687" cy="400" r="2.5" fill="#ff6b57" style="animation-duration:9.9s;animation-delay:-9.1s"/><circle class="ember" cx="910" cy="376" r="1.0" fill="#ffb25e" style="animation-duration:6.2s;animation-delay:-3.0s"/><circle class="ember" cx="536" cy="346" r="2.1" fill="#ffb25e" style="animation-duration:7.0s;animation-delay:-5.4s"/><circle class="ember" cx="1081" cy="344" r="2.6" fill="#ffb25e" style="animation-duration:8.1s;animation-delay:-0.7s"/><circle class="ember" cx="1122" cy="339" r="1.8" fill="#ff6b57" style="animation-duration:7.4s;animation-delay:-1.7s"/><circle class="ember" cx="1006" cy="309" r="2.5" fill="#ffb25e" style="animation-duration:8.8s;animation-delay:-8.1s"/><circle class="ember" cx="759" cy="391" r="1.9" fill="#ff6b57" style="animation-duration:9.0s;animation-delay:-0.6s"/><circle class="ember" cx="411" cy="361" r="2.1" fill="#ff6b57" style="animation-duration:12.5s;animation-delay:-1.5s"/><circle class="ember" cx="1153" cy="322" r="1.3" fill="#ffd9a0" style="animation-duration:12.1s;animation-delay:-1.8s"/>
+  <text x="600" y="386" text-anchor="middle" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#fff">Building secure, offline-first software</text>
+</g>
 </svg>

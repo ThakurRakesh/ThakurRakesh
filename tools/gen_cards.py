@@ -90,51 +90,19 @@ def m_mandala(c1, c2):
     return "".join(s)
 
 
-def m_cards(c1, c2, symbols=("♠", "♥", "♦", "♣")):
-    s = []
-    for i, (ang, sym) in enumerate(zip((-24, -8, 8, 24), symbols)):
-        col = "#ef4444" if sym in "♥♦" else "#0b1020"
-        s.append(f'<g class="fan" style="--a:{ang}deg;animation-delay:{i * .12:.2f}s">'
-                 f'<rect x="{CX - 30}" y="{CY - 50}" width="60" height="90" rx="8" fill="#f8fafc" stroke="{c1}" stroke-width="2"/>'
-                 f'<text x="{CX}" y="{CY + 8}" text-anchor="middle" font-size="30" fill="{col}">{sym}</text></g>')
-    return "".join(s)
-
-
-def m_road(c1, c2):
-    s = [f'<path d="M{CX - 40} {CY - 85} L{CX - 95} {CY + 85} L{CX + 95} {CY + 85} L{CX + 40} {CY - 85} Z" fill="#0b1020" fill-opacity=".7" stroke="{c2}" stroke-opacity=".5"/>']
-    s.append(f'<line x1="{CX}" y1="{CY - 85}" x2="{CX}" y2="{CY + 85}" stroke="#fde047" stroke-width="4" stroke-dasharray="14 14">'
-             f'<animate attributeName="stroke-dashoffset" from="0" to="-56" dur=".6s" repeatCount="indefinite"/></line>')
-    for i, y in enumerate((-60, -20, 25)):
-        s.append(f'<line x1="{CX - 80}" y1="{CY + y}" x2="{CX - 110}" y2="{CY + y}" stroke="{c1}" stroke-width="2" stroke-linecap="round" class="speed" style="animation-delay:{i * .2:.1f}s"/>')
-        s.append(f'<line x1="{CX + 80}" y1="{CY + y + 10}" x2="{CX + 110}" y2="{CY + y + 10}" stroke="{c1}" stroke-width="2" stroke-linecap="round" class="speed" style="animation-delay:{i * .2 + .1:.1f}s"/>')
-    s.append(f'<text x="{CX}" y="{CY + 55}" text-anchor="middle" font-size="34" class="bob">🏎️</text>')
-    return "".join(s)
-
-
 def m_chess(c1, c2):
     s = []
     size = 22
     ox, oy = CX - 2 * size, CY - 2 * size
     for r in range(4):
         for c in range(4):
-            fill = c1 if (r + c) % 2 else "#e2e8f0"
+            fill = c1 if (r + c) % 2 else "#ffe9e4"
             s.append(f'<rect x="{ox + c * size}" y="{oy + r * size}" width="{size}" height="{size}" fill="{fill}" fill-opacity="{.85 if (r + c) % 2 else .9}"/>')
     s.append(f'<rect x="{ox}" y="{oy}" width="{size * 4}" height="{size * 4}" fill="none" stroke="{c2}" stroke-width="2"/>')
-    s.append(f'<text x="{ox + size * .5}" y="{oy + size * 3.75}" font-size="20" text-anchor="middle" fill="#0b1020">♞'
+    s.append(f'<text x="{ox + size * .5}" y="{oy + size * 3.75}" font-size="20" text-anchor="middle" fill="#14030a">♞'
              f'<animate attributeName="x" values="{ox + size * .5};{ox + size * 2.5};{ox + size * 1.5};{ox + size * .5}" dur="4s" repeatCount="indefinite"/>'
              f'<animate attributeName="y" values="{oy + size * 3.75};{oy + size * 2.75};{oy + size * .75};{oy + size * 3.75}" dur="4s" repeatCount="indefinite"/></text>')
     s.append(f'<text x="{CX + 62}" y="{CY - 56}" font-size="22" class="bob">🔥</text>')
-    return "".join(s)
-
-
-def m_tower(c1, c2):
-    s = [f'<path d="M{CX - 70} {CY + 20} h18 v-50 h-6 v-12 h8 v8 h6 v-8 h8 v8 h6 v-8 h8 v12 h-6 v50 h18 v40 h-60 z" fill="{c1}" fill-opacity=".85"/>']
-    s.append(f'<rect x="{CX - 46}" y="{CY - 25}" width="8" height="12" rx="4" fill="#0b1020"/>')
-    for i in range(3):
-        s.append(f'<circle r="4" fill="{c2}"><animateMotion dur="1.4s" begin="{i * .45:.2f}s" repeatCount="indefinite" path="M{CX - 35} {CY - 30} Q{CX + 15} {CY - 80} {CX + 70} {CY + 30}"/></circle>')
-    for i, dy in enumerate((30, 50)):
-        s.append(f'<text y="{CY + dy + 10}" font-size="20">👾<animate attributeName="x" from="{CX + 120}" to="{CX + 45}" dur="{3 + i}s" repeatCount="indefinite"/></text>')
-    s.append(f'<rect x="{CX - 100}" y="{CY + 70}" width="200" height="4" rx="2" fill="{c2}" fill-opacity=".5"/>')
     return "".join(s)
 
 
@@ -145,30 +113,6 @@ def m_particles(c1, c2, core="💀"):
         s.append(f'<circle cx="{x}" cy="{CY + 70}" r="{3 + i % 3}" fill="{c1 if i % 2 else c2}" class="rise" style="animation-delay:{i * .35:.2f}s"/>')
     s.append(f'<circle cx="{CX}" cy="{CY}" r="42" fill="{c1}" fill-opacity=".18" class="pulse"/>')
     s.append(f'<text x="{CX}" y="{CY + 14}" text-anchor="middle" font-size="40" class="bob">{core}</text>')
-    return "".join(s)
-
-
-def m_cube(c1, c2):
-    # isometric cube with rotating hue + floating furniture glyphs
-    a = 50
-    top = f"M{CX} {CY - a} L{CX + a} {CY - a / 2} L{CX} {CY} L{CX - a} {CY - a / 2} Z"
-    left = f"M{CX - a} {CY - a / 2} L{CX} {CY} L{CX} {CY + a} L{CX - a} {CY + a / 2} Z"
-    right = f"M{CX + a} {CY - a / 2} L{CX} {CY} L{CX} {CY + a} L{CX + a} {CY + a / 2} Z"
-    s = [f'<g class="bob"><path d="{top}" fill="{c2}" fill-opacity=".9"/><path d="{left}" fill="{c1}" fill-opacity=".85"/><path d="{right}" fill="{c1}" fill-opacity=".55"/>'
-         f'<path d="{top} {left} {right}" fill="none" stroke="#fff" stroke-opacity=".35"/></g>']
-    for i, (g, dx, dy) in enumerate([("🛋️", -85, -55), ("🪴", 70, -60), ("💡", 75, 55)]):
-        s.append(f'<text x="{CX + dx}" y="{CY + dy}" font-size="22" class="float" style="animation-delay:{i * .7:.1f}s">{g}</text>')
-    return "".join(s)
-
-
-def m_curve(c1, c2):
-    s = [f'<line x1="{CX - 85}" y1="{CY + 70}" x2="{CX + 85}" y2="{CY + 70}" stroke="{c2}" stroke-opacity=".4"/>',
-         f'<line x1="{CX - 85}" y1="{CY - 75}" x2="{CX - 85}" y2="{CY + 70}" stroke="{c2}" stroke-opacity=".4"/>']
-    pts = [(CX - 80 + i * 8, CY - 65 + 130 * (1 - math.exp(-i / 5)) + (6 * math.sin(i * 1.7))) for i in range(21)]
-    d = "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in pts)
-    s.append(f'<path d="{d}" fill="none" stroke="url(#g2)" stroke-width="3" stroke-linecap="round" stroke-dasharray="600" class="draw"/>')
-    s.append(f'<text x="{CX + 20}" y="{CY - 45}" font-family="{MONO}" font-size="12" fill="{c2}">loss ↓</text>')
-    s.append(f'<text x="{CX + 20}" y="{CY - 28}" font-family="{MONO}" font-size="11" fill="#94a3b8">LoRA · QLoRA</text>')
     return "".join(s)
 
 
@@ -187,133 +131,135 @@ def m_forge(c1, c2):
     return "".join(s)
 
 
-def m_sweep(c1, c2):
-    s = []
-    for i in range(9):
-        y = CY - 40 + (i % 3) * 30
-        s.append(f'<rect x="{CX - 60 + (i // 3) * 22}" y="{y}" width="14" height="14" rx="3" fill="{c2 if i % 2 else c1}" class="dust" style="animation-delay:{i * .2:.1f}s"/>')
-    s.append(f'<text x="{CX + 25}" y="{CY + 35}" font-size="42" class="brush">🧹</text>')
+def m_code(c1, c2):
+    """Code-editor window whose lines type themselves in."""
+    s = [f'<rect x="{CX - 80}" y="{CY - 65}" width="160" height="130" rx="10" fill="#14030a" stroke="{c1}" stroke-opacity=".8"/>']
+    for i in range(3):
+        s.append(f'<circle cx="{CX - 66 + i * 13}" cy="{CY - 51}" r="4" fill="{c2}" fill-opacity="{1 - i * .3:.1f}"/>')
+    for i, (ind, w) in enumerate([(0, 70), (14, 95), (28, 60), (28, 82), (14, 40), (0, 24)]):
+        s.append(f'<rect x="{CX - 66 + ind}" y="{CY - 34 + i * 15}" width="{w}" height="6" rx="3" fill="{c1 if i % 2 else c2}" class="type" style="animation-delay:{i * .3:.1f}s"/>')
     return "".join(s)
 
 
-def m_ledger(c1, c2):
-    s = [f'<rect x="{CX - 55}" y="{CY - 75}" width="110" height="150" rx="10" fill="#f8fafc" fill-opacity=".95"/>',
-         f'<rect x="{CX - 55}" y="{CY - 75}" width="110" height="26" rx="10" fill="{c1}"/>',
-         f'<text x="{CX}" y="{CY - 57}" text-anchor="middle" font-family="{MONO}" font-size="11" fill="#fff" font-weight="700">GST BILL</text>']
-    for i in range(5):
-        y = CY - 35 + i * 18
-        s.append(f'<rect x="{CX - 42}" y="{y}" width="{50 + (i * 13) % 30}" height="6" rx="3" fill="#94a3b8" class="type" style="animation-delay:{i * .4:.1f}s"/>')
-        s.append(f'<rect x="{CX + 22}" y="{y}" width="20" height="6" rx="3" fill="{c1}" class="type" style="animation-delay:{i * .4 + .2:.1f}s"/>')
-    s.append(f'<text x="{CX}" y="{CY + 66}" text-anchor="middle" font-family="{MONO}" font-size="13" font-weight="700" fill="{c1}">₹ TOTAL</text>')
-    s.append(f'<text x="{CX + 55}" y="{CY - 70}" font-size="24" class="bob">🧾</text>')
+def m_branches(c1, c2):
+    """Commit graph: a trunk and two branches with commits travelling along them."""
+    paths = [f"M{CX - 80} {CY} H{CX + 80}", f"M{CX - 55} {CY} C{CX - 25} {CY} {CX - 35} {CY - 55} {CX} {CY - 55} H{CX + 65}",
+             f"M{CX - 25} {CY} C{CX + 5} {CY} {CX - 5} {CY + 55} {CX + 30} {CY + 55} H{CX + 75}"]
+    s = [f'<path d="{p}" fill="none" stroke="{c1}" stroke-width="3" stroke-opacity=".7"/>' for p in paths]
+    for i, (dx, dy) in enumerate([(-80, 0), (-25, 0), (30, 0), (80, 0), (5, -55), (65, -55), (30, 55), (75, 55)]):
+        s.append(f'<circle cx="{CX + dx}" cy="{CY + dy}" r="7" fill="#14030a" stroke="{c2}" stroke-width="3"/>')
+    for i, p in enumerate(paths):
+        s.append(f'<circle r="5" fill="#fff"><animateMotion dur="{2.6 + i * .5}s" repeatCount="indefinite" path="{p}"/></circle>')
+    return "".join(s)
+
+
+def m_form(c1, c2):
+    """Document whose fields fill in one after another."""
+    s = [f'<rect x="{CX - 58}" y="{CY - 78}" width="116" height="156" rx="8" fill="#fff4f2"/>',
+         f'<rect x="{CX - 44}" y="{CY - 64}" width="60" height="8" rx="4" fill="{c1}"/>']
+    for i in range(4):
+        y = CY - 44 + i * 27
+        s.append(f'<rect x="{CX - 44}" y="{y}" width="88" height="18" rx="4" fill="none" stroke="{c1}" stroke-opacity=".6"/>')
+        s.append(f'<rect x="{CX - 38}" y="{y + 6}" width="{44 + (i * 17) % 32}" height="6" rx="3" fill="#7a1024" class="type" style="animation-delay:{i * .5:.1f}s"/>')
+    return "".join(s)
+
+
+def m_tiles(c1, c2):
+    """TV screen with app tiles and a focus ring that moves between them."""
+    s = [f'<rect x="{CX - 88}" y="{CY - 62}" width="176" height="110" rx="8" fill="#14030a" stroke="{c2}" stroke-width="2"/>',
+         f'<rect x="{CX - 30}" y="{CY + 58}" width="60" height="5" rx="2" fill="{c2}" fill-opacity=".7"/>']
+    for r in range(2):
+        for c in range(3):
+            s.append(f'<rect x="{CX - 74 + c * 51}" y="{CY - 46 + r * 42}" width="44" height="34" rx="6" fill="{c1}" fill-opacity="{.45 + .15 * ((r + c) % 3):.2f}"/>')
+    xs = ";".join(str(CX - 76 + c * 51) for c in (0, 1, 2, 2, 1, 0, 0))
+    ys = ";".join(str(CY - 48 + r * 42) for r in (0, 0, 0, 1, 1, 1, 0))
+    s.append(f'<rect x="{CX - 76}" y="{CY - 48}" width="48" height="38" rx="8" fill="none" stroke="#fff" stroke-width="2.5">'
+             f'<animate attributeName="x" values="{xs}" dur="7s" repeatCount="indefinite"/><animate attributeName="y" values="{ys}" dur="7s" repeatCount="indefinite"/></rect>')
     return "".join(s)
 
 
 # ---------------------------------------------------------------- projects
+# Crimson pairs: (main, highlight). Every card stays inside this family.
+CRIMSON, SCARLET = ("#f0284a", "#ff8a7a"), ("#ff4438", "#ffb25e")
+ROSE, EMBER = ("#ff4d73", "#ffc2cb"), ("#e8364f", "#ffc857")
+
+# Pinned apps only. slug, emoji, title, tagline lines, chips, colours, motif, status, is_public
 PROJECTS = [
-    # slug, emoji, title, tagline lines, chips, colours, motif, status
     ("ai-interview-coach", "🎯", "AI Interview Coach",
      ["AI panel from dev to CEO, live", "proctoring & offline compilers"],
-     ["MAUI", "Local LLMs", "SignalR"], ("#7c5cff", "#22d3ee"), m_radar, "IN DEVELOPMENT"),
-    ("blackchamber-x", "🛡️", "Blackchamber-X",
-     ["Air-gapped LLM studio & agents", "locked to scope & clearance"],
-     [".NET 10", "MCP", "Ollama API"], ("#a855f7", "#f472b6"), m_neural, "IN DEVELOPMENT"),
-    ("offline-agent-platform", "🤖", "Offline Agents",
-     ["100% offline multi-agent platform", "with RAG & any database"],
-     ["Clean Arch", "DDD", "Ollama", "RAG"], ("#06b6d4", "#3b82f6"), lambda a, b: m_orbit(a, b, "🤖"), "IN DEVELOPMENT"),
-    ("offline-local-ai-trainer", "🧪", "Local AI Trainer",
-     ["Test Ollama models, manage data,", "orchestrate LoRA fine-tuning"],
-     [".NET 10", "Blazor Hybrid", "Python"], ("#10b981", "#22d3ee"), m_curve, "IN DEVELOPMENT"),
+     ["MAUI", "Local LLMs", "SignalR"], CRIMSON, m_radar, "IN DEVELOPMENT", False),
+    ("offline-agent-platform", "🤖", "Offline Agent Platform",
+     ["Fully offline multi-agent platform", "with RAG over any database"],
+     ["Clean Arch", "Ollama", "RAG"], SCARLET, lambda a, b: m_orbit(a, b, "🤖"), "IN DEVELOPMENT", False),
     ("llm-forge", "⚒️", "LLM Forge",
      ["Run & fine-tune local LLMs", "on Android & Windows, offline"],
-     ["MAUI", "Android", "Windows"], ("#f97316", "#f43f5e"), m_forge, "IN DEVELOPMENT"),
-    ("design-studio-3d", "🏠", "Design Studio 3D",
-     ["Interior & exterior 3D design", "with an on-device AI assistant"],
-     ["MAUI", "3D", "Local LLM"], ("#ec4899", "#8b5cf6"), m_cube, "IN DEVELOPMENT"),
-    ("kirana-ledger", "🧾", "Kirana Ledger",
-     ["SaaS for Indian general stores —", "GST billing, stock & udhar"],
-     ["Blazor", "MudBlazor", "MAUI"], ("#16a34a", "#84cc16"), m_ledger, "IN DEVELOPMENT"),
-    ("last-pride-standing", "🏰", "Last Pride Standing",
-     ["Endless offline tower defence —", "Tower Defence edition"],
-     ["C#", "MonoGame", "Windows"], ("#eab308", "#f97316"), m_tower, "LIVE ON MICROSOFT STORE"),
-    ("rook-and-roast", "♟️", "Rook & Roast",
-     ["Self-learning, always-hard chess AI", "that roasts every move you make"],
-     ["MAUI", "Win", "Android", "iOS"], ("#64748b", "#f97316"), m_chess, "IN DEVELOPMENT"),
-    ("redline-rush", "🏎️", "Redline Rush",
-     ["Arcade racing — one C# codebase", "for Windows, Android & iOS"],
-     ["MonoGame", "C#"], ("#ef4444", "#f59e0b"), m_road, "IN DEVELOPMENT"),
-    ("card-hero-battle", "⚔️", "Card Hero Battle",
-     ["Competitive hero card battler,", "LAN & online ranked matches"],
-     ["Stride", ".NET 10", "ASP.NET Core"], ("#6366f1", "#ef4444"), lambda a, b: m_cards(a, b, ("⚔", "🛡", "★", "⚡")), "IN DEVELOPMENT"),
-    ("royal-sweep", "🃏", "Royal Sweep",
-     ["Classic Indian Seep — vs AI,", "LAN & room-code online"],
-     [".NET 10", "MAUI"], ("#b45309", "#facc15"), m_cards, "IN DEVELOPMENT"),
-    ("bonecaller", "💀", "BoneCaller",
-     ["Necromancer action game — raise", "your undead army"],
-     ["C#", "Windows", "Android"], ("#22c55e", "#a855f7"), m_particles, "IN DEVELOPMENT"),
-    ("mypanditg", "🕉️", "MyPanditG",
-     ["Offline panchang, kundali,", "matching & puja vidhi"],
-     ["MAUI", "Android", "Windows"], ("#f97316", "#facc15"), m_mandala, "IN DEVELOPMENT"),
-    ("doomsday", "☢️", "Doomsday",
-     ["Offline survival handbook —", "works when nothing else does"],
-     ["MAUI", "Android", "Windows"], ("#84cc16", "#eab308"), m_rings, "IN DEVELOPMENT"),
-    ("cleansweep", "🧹", "CleanSweep",
-     ["Mobile cache cleaner — reclaim", "space in one tap"],
-     [".NET MAUI", "Android"], ("#0ea5e9", "#22d3ee"), m_sweep, "IN DEVELOPMENT"),
-    ("arthsaar", "📈", "ArthSaar",
-     ["NSE stock intelligence — full history,", "CAGR, signals & on-device AI"],
-     ["MAUI", "LlamaSharp", "AES-256"], ("#0ea5e9", "#22c55e"), m_bars, "IN DEVELOPMENT"),
-    ("orbiq-studio-player", "🎬", "OrbiQ Studio Player",
-     ["Audio & video player with Live TV,", "world radio & 8K AI upscaling"],
-     ["MAUI", "Android", "Windows"], ("#f43f5e", "#a855f7"), lambda a, b: m_orbit(a, b, "🎬"), "IN DEVELOPMENT"),
-    ("briefslider", "📊", "Briefslider",
-     ["Word & notes to PPT with an", "on-device AI and 765+ themes"],
-     ["MAUI", "SmolLM2", "Windows"], ("#5b8fa8", "#c49a6c"), lambda a, b: m_cards(a, b, ("▤", "▦", "◧", "★")), "IN DEVELOPMENT"),
-    ("ledgerly-estates", "🏢", "Ledgerly Estates",
-     ["Multi-tenant real-estate operations", "& compliance platform"],
-     [".NET 10", "SaaS", "Multi-tenant"], ("#14b8a6", "#6366f1"), m_bars, "BLUEPRINT"),
-    ("puredraft", "📝", "PureDraft",
-     ["Offline notes-to-documents —", ".docx, .md & .pdf from plain text"],
-     [".NET 10", "MAUI", "CLI"], ("#c49a6c", "#5b8fa8"), m_curve, "IN DEVELOPMENT"),
+     ["MAUI", "Android", "Windows"], EMBER, m_forge, "IN DEVELOPMENT", False),
+    ("blackchamber-x", "🛡️", "Blackchamber-X",
+     ["Air-gapped LLM studio & agents", "locked to scope & clearance"],
+     [".NET 10", "MCP", "Ollama API"], ROSE, m_neural, "IN DEVELOPMENT", True),
+    ("examtrail", "🚆", "ExamTrail",
+     ["Govt exam prep: 20k questions per", "exam, mocks, tricks, 13 languages"],
+     ["MAUI", "Android", "Offline"], SCARLET, m_bars, "IN DEVELOPMENT", False),
+    ("devforge-studio", "🧑‍💻", "DevForge Studio",
+     ["Developer mastery, mock interviews", "& AI exam prep, fully offline"],
+     ["MAUI", "DSA", "Code visualiser"], CRIMSON, m_code, "IN DEVELOPMENT", False),
+    ("masterdomains", "📚", "MasterDomains",
+     ["Domain knowledge & prompt library", "across industries and platforms"],
+     ["MAUI", "On-device AI", "Docker"], ROSE, m_neural, "IN DEVELOPMENT", False),
     ("polyverba", "🗣️", "Polyverba",
      ["Learn 14+ languages offline like a", "game, with an in-house AI tutor"],
-     ["MAUI", "Tiny GPT", "Offline"], ("#22c55e", "#facc15"), lambda a, b: m_orbit(a, b, "🗣️"), "IN DEVELOPMENT"),
-    ("skillhub", "🧩", "SkillHub.ai",
-     ["200 AI skills in 20 packs —", "socials, jobs & freelancing"],
-     [".NET", "MAUI", "CLI"], ("#8b5cf6", "#22d3ee"), m_neural, "IN DEVELOPMENT"),
-    ("examtrail", "🚆", "ExamTrail",
-     ["Govt exam prep — 20k questions per", "exam, mocks, tricks, 13 languages"],
-     ["MAUI", "Android", "Offline"], ("#2563eb", "#f97316"), m_bars, "IN DEVELOPMENT"),
-    ("zeverlens", "💍", "ZeverLens",
-     ["Jewellery try-on SaaS with live", "gold-rate pricing & 3D preview"],
-     ["MAUI", "ASP.NET Core", "Blazor"], ("#eab308", "#f472b6"), m_radar, "IN DEVELOPMENT"),
-    ("jarvis-system", "🎙️", "Jarvis System",
-     ["Voice assistant with wake word,", "task agents & self-learning"],
-     ["MAUI", "Local LLM", "Agents"], ("#22d3ee", "#3b82f6"), lambda a, b: m_rings(a, b, "🎙️"), "IN DEVELOPMENT"),
+     ["MAUI", "Tiny GPT", "Offline"], EMBER, lambda a, b: m_orbit(a, b, "🗣️"), "IN DEVELOPMENT", False),
+    ("quantumshield-api", "🔐", "QuantumShield API",
+     ["Post-quantum .NET 10 backend", "template with ML-KEM & ML-DSA"],
+     [".NET 10", "PQC", "Clean Arch"], CRIMSON, lambda a, b: m_rings(a, b, "🔐"), "IN DEVELOPMENT", False),
+    ("githaven", "🗄️", "GitHaven",
+     ["Self-hosted private Git server for", "Windows desktop and Android"],
+     ["C++", "Windows", "Android"], SCARLET, m_branches, "IN DEVELOPMENT", False),
+    ("homedrive", "💾", "HomeDrive",
+     ["Turns a laptop and a hard disk", "into a private home cloud"],
+     ["WSL", "Docker", "Tailscale"], EMBER, lambda a, b: m_orbit(a, b, "💾"), "IN DEVELOPMENT", False),
+    ("ledgerly-estates", "🏢", "Ledgerly Estates",
+     ["Multi-tenant real-estate operations", "& compliance platform"],
+     [".NET 10", "PostgreSQL", "PQC"], ROSE, m_bars, "IN DEVELOPMENT", False),
+    ("pdf-fillable", "📄", "PDF Fillable",
+     ["Turns PDFs and photos of papers", "into editable, shareable forms"],
+     ["MAUI", "In-house OCR"], CRIMSON, m_form, "IN DEVELOPMENT", False),
+    ("orbiq-livetv-player", "📺", "OrbiQ LiveTV Player",
+     ["Live TV and world radio for phone", "and Android TV, with recording"],
+     ["MAUI", "Android TV", "Windows"], SCARLET, lambda a, b: m_rings(a, b, "📺"), "IN DEVELOPMENT", False),
+    ("tv-launcher", "🖥️", "TV Launcher",
+     ["Custom Android TV home with live", "themes and a built-in clean-up"],
+     [".NET for Android", "ADB"], EMBER, m_tiles, "IN DEVELOPMENT", True),
+    ("kundali-companion-pro", "🕉️", "Kundali Companion Pro",
+     ["Offline panchang, kundali,", "matching & puja vidhi"],
+     ["MAUI", "Android", "Windows"], ROSE, m_mandala, "IN DEVELOPMENT", False),
+    ("rook-and-roast", "♟️", "Rook & Roast",
+     ["Self-learning, always-hard chess AI", "that roasts every move you make"],
+     ["MAUI", "Win", "Android", "iOS"], CRIMSON, m_chess, "IN DEVELOPMENT", False),
     ("starward-reach", "🚀", "Starward Reach",
-     ["3D sci-fi space strategy —", "fleets, crews & living star maps"],
-     ["MonoGame", "3D", "Android"], ("#6366f1", "#22d3ee"), lambda a, b: m_orbit(a, b, "🪐"), "IN DEVELOPMENT"),
-    ("arcademania", "🕹️", "ArcadeMania",
-     ["10,000 games in one — arcade,", "simulation & fighting in 4K"],
-     ["MAUI", "Xbox / PS pads"], ("#f43f5e", "#facc15"), lambda a, b: m_particles(a, b, "🕹️"), "IN DEVELOPMENT"),
+     ["3D sci-fi space strategy with", "fleets, crews & living star maps"],
+     ["MonoGame", "3D", "Android"], SCARLET, lambda a, b: m_orbit(a, b, "🪐"), "IN DEVELOPMENT", False),
+    ("skyfire-zerodrop", "🪂", "SkyFire-ZeroDrop",
+     ["Battle-royale game with its own", ".NET match server"],
+     [".NET 10", "MAUI", "SQLite"], EMBER, lambda a, b: m_particles(a, b, "🪂"), "EARLY ALPHA", False),
 ]
 
 
-def card(slug, emoji, title, lines, chips, colours, motif, status):
+def card(slug, emoji, title, lines, chips, colours, motif, status, is_public):
     c1, c2 = colours
-    live = status.startswith("LIVE")
-    pill_col = "#22c55e" if live else c1
+    pill_col = c2
+    repo = "PUBLIC REPO" if is_public else "PRIVATE REPO"
     pill_w = 30 + len(status) * 7.6
     chip_svg, x = [], 28
     for ch in chips:
         w = 16 + len(ch) * 7
         chip_svg.append(f'<rect x="{x}" y="226" width="{w}" height="24" rx="12" fill="{c1}" fill-opacity=".18" stroke="{c1}" stroke-opacity=".6"/>'
-                        f'<text x="{x + w / 2}" y="242" text-anchor="middle" font-family="{MONO}" font-size="11.5" fill="#e2e8f0">{esc(ch)}</text>')
+                        f'<text x="{x + w / 2}" y="242" text-anchor="middle" font-family="{MONO}" font-size="11.5" fill="#ffe4e1">{esc(ch)}</text>')
         x += w + 8
-    tagline = "".join(f'<text x="28" y="{150 + i * 22}" font-family="{FONT}" font-size="14.5" fill="#cbd5e1">{esc(l)}</text>' for i, l in enumerate(lines))
+    tagline = "".join(f'<text x="28" y="{150 + i * 22}" font-family="{FONT}" font-size="14.5" fill="#f3cfcd">{esc(l)}</text>' for i, l in enumerate(lines))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{esc(title)} — {esc(' '.join(lines))}">
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#151b3b"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14030a"/><stop offset=".55" stop-color="#3a0714"/><stop offset="1" stop-color="#6d0f22"/></linearGradient>
   <linearGradient id="g2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient>
   <linearGradient id="bd" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="{c1}"><animate attributeName="stop-color" values="{c1};{c2};{c1}" dur="6s" repeatCount="indefinite"/></stop>
@@ -325,7 +271,7 @@ def card(slug, emoji, title, lines, chips, colours, motif, status):
   <clipPath id="clip"><rect width="{W}" height="{H}" rx="18"/></clipPath>
   <style>
     .in   {{ animation: in .9s ease-out backwards; }}
-    @keyframes in {{ from {{ opacity:0; transform: translateY(10px); }} }}
+    @keyframes in {{ from {{ transform: translateY(10px); }} }}
     .pulse {{ animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }}
     @keyframes pulse {{ 0%,100% {{ opacity:.55; transform: scale(.9); }} 50% {{ opacity:1; transform: scale(1.12); }} }}
     .spin {{ animation: spin 3s linear infinite; transform-origin: {CX}px {CY}px; }}
@@ -360,11 +306,13 @@ def card(slug, emoji, title, lines, chips, colours, motif, status):
     @keyframes scan {{ from {{ transform: translateY(-80px); }} to {{ transform: translateY({H}px); }} }}
     .live {{ animation: blink 1.4s ease-in-out infinite; }}
     @keyframes blink {{ 50% {{ opacity:.25; }} }}
+    @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} }}
   </style>
 </defs>
 <g clip-path="url(#clip)">
   <rect width="{W}" height="{H}" fill="url(#bg)"/>
   <circle cx="{CX}" cy="{CY}" r="150" fill="url(#glow)"/>
+  <path d="M0 {H} L0 214 L70 176 L128 208 L205 160 L290 216 L372 178 L450 222 L{W} 170 L{W} {H} Z" fill="#14030a" fill-opacity=".45"/>
   <g>{motif(c1, c2)}</g>
   <rect class="scan" x="0" y="0" width="{W}" height="80" fill="url(#scan)"/>
   <g class="in">
@@ -373,14 +321,19 @@ def card(slug, emoji, title, lines, chips, colours, motif, status):
     <text x="50" y="43" font-family="{MONO}" font-size="11" font-weight="700" fill="{pill_col}" letter-spacing=".5">{esc(status)}</text>
   </g>
   <g class="in" style="animation-delay:.2s">
-    <text x="28" y="105" font-family="{FONT}" font-size="26" font-weight="800" fill="#fff">{emoji} {esc(title)}</text>
+    <text x="28" y="105" font-family="{FONT}" font-size="24" font-weight="800" fill="#fff">{emoji} {esc(title)}</text>
   </g>
   <g class="in" style="animation-delay:.4s">{tagline}</g>
   <g class="in" style="animation-delay:.6s">{"".join(chip_svg)}</g>
+  <text x="{W - 28}" y="242" text-anchor="end" font-family="{MONO}" font-size="10.5" letter-spacing=".5" fill="#f3cfcd">{repo}</text>
 </g>
 <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="17" fill="none" stroke="url(#bd)" stroke-width="2"/>
 </svg>'''
 
+
+for old in os.listdir(OUT):  # cards of apps that are no longer pinned
+    if old[:-4] not in {p[0] for p in PROJECTS}:
+        os.remove(os.path.join(OUT, old))
 
 for p in PROJECTS:
     with open(os.path.join(OUT, p[0] + ".svg"), "w", encoding="utf-8") as f:
@@ -392,8 +345,8 @@ TECH = ["C#", ".NET 10", "ASP.NET Core", "Web API", "Blazor", ".NET MAUI", "EF C
         "SQL Server", "PostgreSQL", "MySQL", "MongoDB", "Redis", "SQLite", "Azure", "Key Vault", "Blob Storage", "App Service",
         "Docker", "Kubernetes", "CI/CD", "GitHub Actions", "React", "Angular", "TypeScript", "MudBlazor", "DevExpress",
         "MonoGame", "Stride", "Ollama", "Local LLMs", "RAG", "LoRA / QLoRA", "Hugging Face", "Python", "AI Agents",
-        "AES-256-GCM", "JWT / JWE", "2FA / OTP", "Microsoft Graph", "CQRS", "DDD", "Microservices", "MSTest", "TDD"]
-cols = ["#7c5cff", "#22d3ee", "#a78bfa", "#38bdf8", "#f472b6", "#34d399"]
+        "AES-256-GCM", "ML-KEM / ML-DSA", "JWT / JWE", "2FA / OTP", "Microsoft Graph", "CQRS", "DDD", "Microservices", "MSTest", "TDD"]
+cols = ["#f0284a", "#ff8a7a", "#ff4438", "#ffb25e", "#ff4d73", "#ffc857"]
 
 
 def row(items, y, dur, reverse=False):
@@ -402,7 +355,7 @@ def row(items, y, dur, reverse=False):
         w = 26 + len(t) * 8.2
         c = cols[i % len(cols)]
         parts.append(f'<rect x="{x:.0f}" y="{y}" width="{w:.0f}" height="34" rx="17" fill="{c}" fill-opacity=".14" stroke="{c}" stroke-opacity=".55"/>'
-                     f'<text x="{x + w / 2:.0f}" y="{y + 22}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="#e2e8f0">{esc(t)}</text>')
+                     f'<text x="{x + w / 2:.0f}" y="{y + 22}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="#ffe4e1">{esc(t)}</text>')
         x += w + 12
     total = x
     body = "".join(parts)
@@ -422,7 +375,7 @@ marquee = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" 
   <clipPath id="c"><rect width="1200" height="110" rx="16"/></clipPath>
 </defs>
 <g clip-path="url(#c)">
-  <rect width="1200" height="110" fill="#0b1020"/>
+  <rect width="1200" height="110" fill="#22050d"/>
   <g mask="url(#m)">
     {row(TECH[:half], 12, 60)}
     {row(TECH[half:], 62, 70, reverse=True)}

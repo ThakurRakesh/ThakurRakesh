@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="280" viewBox="0 0 560 280" role="img" aria-label="Rook &amp; Roast — Self-learning, always-hard chess AI that roasts every move you make">
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#151b3b"/></linearGradient>
-  <linearGradient id="g2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#64748b"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14030a"/><stop offset=".55" stop-color="#3a0714"/><stop offset="1" stop-color="#6d0f22"/></linearGradient>
+  <linearGradient id="g2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f0284a"/><stop offset="1" stop-color="#ff8a7a"/></linearGradient>
   <linearGradient id="bd" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#64748b"><animate attributeName="stop-color" values="#64748b;#f97316;#64748b" dur="6s" repeatCount="indefinite"/></stop>
-    <stop offset="1" stop-color="#f97316"><animate attributeName="stop-color" values="#f97316;#64748b;#f97316" dur="6s" repeatCount="indefinite"/></stop>
+    <stop offset="0" stop-color="#f0284a"><animate attributeName="stop-color" values="#f0284a;#ff8a7a;#f0284a" dur="6s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#ff8a7a"><animate attributeName="stop-color" values="#ff8a7a;#f0284a;#ff8a7a" dur="6s" repeatCount="indefinite"/></stop>
   </linearGradient>
-  <radialGradient id="glow"><stop offset="0" stop-color="#64748b" stop-opacity=".45"/><stop offset="1" stop-color="#64748b" stop-opacity="0"/></radialGradient>
-  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f97316" stop-opacity="0"/><stop offset="1" stop-color="#f97316" stop-opacity=".55"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#f0284a" stop-opacity=".45"/><stop offset="1" stop-color="#f0284a" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff8a7a" stop-opacity="0"/><stop offset="1" stop-color="#ff8a7a" stop-opacity=".55"/></linearGradient>
   <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
   <clipPath id="clip"><rect width="560" height="280" rx="18"/></clipPath>
   <style>
     .in   { animation: in .9s ease-out backwards; }
-    @keyframes in { from { opacity:0; transform: translateY(10px); } }
+    @keyframes in { from { transform: translateY(10px); } }
     .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
     @keyframes pulse { 0%,100% { opacity:.55; transform: scale(.9); } 50% { opacity:1; transform: scale(1.12); } }
     .spin { animation: spin 3s linear infinite; transform-origin: 462px 128px; }
@@ -47,23 +47,26 @@
     @keyframes scan { from { transform: translateY(-80px); } to { transform: translateY(280px); } }
     .live { animation: blink 1.4s ease-in-out infinite; }
     @keyframes blink { 50% { opacity:.25; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
 </defs>
 <g clip-path="url(#clip)">
   <rect width="560" height="280" fill="url(#bg)"/>
   <circle cx="462" cy="128" r="150" fill="url(#glow)"/>
-  <g><rect x="418" y="84" width="22" height="22" fill="#e2e8f0" fill-opacity="0.9"/><rect x="440" y="84" width="22" height="22" fill="#64748b" fill-opacity="0.85"/><rect x="462" y="84" width="22" height="22" fill="#e2e8f0" fill-opacity="0.9"/><rect x="484" y="84" width="22" height="22" fill="#64748b" fill-opacity="0.85"/><rect x="418" y="106" width="22" height="22" fill="#64748b" fill-opacity="0.85"/><rect x="440" y="106" width="22" height="22" fill="#e2e8f0" fill-opacity="0.9"/><rect x="462" y="106" width="22" height="22" fill="#64748b" fill-opacity="0.85"/><rect x="484" y="106" width="22" height="22" fill="#e2e8f0" fill-opacity="0.9"/><rect x="418" y="128" width="22" height="22" fill="#e2e8f0" fill-opacity="0.9"/><rect x="440" y="128" width="22" height="22" fill="#64748b" fill-opacity="0.85"/><rect x="462" y="128" width="22" height="22" fill="#e2e8f0" fill-opacity="0.9"/><rect x="484" y="128" width="22" height="22" fill="#64748b" fill-opacity="0.85"/><rect x="418" y="150" width="22" height="22" fill="#64748b" fill-opacity="0.85"/><rect x="440" y="150" width="22" height="22" fill="#e2e8f0" fill-opacity="0.9"/><rect x="462" y="150" width="22" height="22" fill="#64748b" fill-opacity="0.85"/><rect x="484" y="150" width="22" height="22" fill="#e2e8f0" fill-opacity="0.9"/><rect x="418" y="84" width="88" height="88" fill="none" stroke="#f97316" stroke-width="2"/><text x="429.0" y="166.5" font-size="20" text-anchor="middle" fill="#0b1020">♞<animate attributeName="x" values="429.0;473.0;451.0;429.0" dur="4s" repeatCount="indefinite"/><animate attributeName="y" values="166.5;144.5;100.5;166.5" dur="4s" repeatCount="indefinite"/></text><text x="524" y="72" font-size="22" class="bob">🔥</text></g>
+  <path d="M0 280 L0 214 L70 176 L128 208 L205 160 L290 216 L372 178 L450 222 L560 170 L560 280 Z" fill="#14030a" fill-opacity=".45"/>
+  <g><rect x="418" y="84" width="22" height="22" fill="#ffe9e4" fill-opacity="0.9"/><rect x="440" y="84" width="22" height="22" fill="#f0284a" fill-opacity="0.85"/><rect x="462" y="84" width="22" height="22" fill="#ffe9e4" fill-opacity="0.9"/><rect x="484" y="84" width="22" height="22" fill="#f0284a" fill-opacity="0.85"/><rect x="418" y="106" width="22" height="22" fill="#f0284a" fill-opacity="0.85"/><rect x="440" y="106" width="22" height="22" fill="#ffe9e4" fill-opacity="0.9"/><rect x="462" y="106" width="22" height="22" fill="#f0284a" fill-opacity="0.85"/><rect x="484" y="106" width="22" height="22" fill="#ffe9e4" fill-opacity="0.9"/><rect x="418" y="128" width="22" height="22" fill="#ffe9e4" fill-opacity="0.9"/><rect x="440" y="128" width="22" height="22" fill="#f0284a" fill-opacity="0.85"/><rect x="462" y="128" width="22" height="22" fill="#ffe9e4" fill-opacity="0.9"/><rect x="484" y="128" width="22" height="22" fill="#f0284a" fill-opacity="0.85"/><rect x="418" y="150" width="22" height="22" fill="#f0284a" fill-opacity="0.85"/><rect x="440" y="150" width="22" height="22" fill="#ffe9e4" fill-opacity="0.9"/><rect x="462" y="150" width="22" height="22" fill="#f0284a" fill-opacity="0.85"/><rect x="484" y="150" width="22" height="22" fill="#ffe9e4" fill-opacity="0.9"/><rect x="418" y="84" width="88" height="88" fill="none" stroke="#ff8a7a" stroke-width="2"/><text x="429.0" y="166.5" font-size="20" text-anchor="middle" fill="#14030a">♞<animate attributeName="x" values="429.0;473.0;451.0;429.0" dur="4s" repeatCount="indefinite"/><animate attributeName="y" values="166.5;144.5;100.5;166.5" dur="4s" repeatCount="indefinite"/></text><text x="524" y="72" font-size="22" class="bob">🔥</text></g>
   <rect class="scan" x="0" y="0" width="560" height="80" fill="url(#scan)"/>
   <g class="in">
-    <rect x="28" y="28" width="136" height="22" rx="11" fill="#64748b" fill-opacity=".18" stroke="#64748b" stroke-opacity=".7"/>
-    <circle cx="40" cy="39" r="4" fill="#64748b" class="live"/>
-    <text x="50" y="43" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#64748b" letter-spacing=".5">IN DEVELOPMENT</text>
+    <rect x="28" y="28" width="136" height="22" rx="11" fill="#ff8a7a" fill-opacity=".18" stroke="#ff8a7a" stroke-opacity=".7"/>
+    <circle cx="40" cy="39" r="4" fill="#ff8a7a" class="live"/>
+    <text x="50" y="43" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#ff8a7a" letter-spacing=".5">IN DEVELOPMENT</text>
   </g>
   <g class="in" style="animation-delay:.2s">
-    <text x="28" y="105" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#fff">♟️ Rook &amp; Roast</text>
+    <text x="28" y="105" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#fff">♟️ Rook &amp; Roast</text>
   </g>
-  <g class="in" style="animation-delay:.4s"><text x="28" y="150" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14.5" fill="#cbd5e1">Self-learning, always-hard chess AI</text><text x="28" y="172" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14.5" fill="#cbd5e1">that roasts every move you make</text></g>
-  <g class="in" style="animation-delay:.6s"><rect x="28" y="226" width="44" height="24" rx="12" fill="#64748b" fill-opacity=".18" stroke="#64748b" stroke-opacity=".6"/><text x="50.0" y="242" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#e2e8f0">MAUI</text><rect x="80" y="226" width="37" height="24" rx="12" fill="#64748b" fill-opacity=".18" stroke="#64748b" stroke-opacity=".6"/><text x="98.5" y="242" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#e2e8f0">Win</text><rect x="125" y="226" width="65" height="24" rx="12" fill="#64748b" fill-opacity=".18" stroke="#64748b" stroke-opacity=".6"/><text x="157.5" y="242" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#e2e8f0">Android</text><rect x="198" y="226" width="37" height="24" rx="12" fill="#64748b" fill-opacity=".18" stroke="#64748b" stroke-opacity=".6"/><text x="216.5" y="242" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#e2e8f0">iOS</text></g>
+  <g class="in" style="animation-delay:.4s"><text x="28" y="150" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14.5" fill="#f3cfcd">Self-learning, always-hard chess AI</text><text x="28" y="172" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14.5" fill="#f3cfcd">that roasts every move you make</text></g>
+  <g class="in" style="animation-delay:.6s"><rect x="28" y="226" width="44" height="24" rx="12" fill="#f0284a" fill-opacity=".18" stroke="#f0284a" stroke-opacity=".6"/><text x="50.0" y="242" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#ffe4e1">MAUI</text><rect x="80" y="226" width="37" height="24" rx="12" fill="#f0284a" fill-opacity=".18" stroke="#f0284a" stroke-opacity=".6"/><text x="98.5" y="242" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#ffe4e1">Win</text><rect x="125" y="226" width="65" height="24" rx="12" fill="#f0284a" fill-opacity=".18" stroke="#f0284a" stroke-opacity=".6"/><text x="157.5" y="242" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#ffe4e1">Android</text><rect x="198" y="226" width="37" height="24" rx="12" fill="#f0284a" fill-opacity=".18" stroke="#f0284a" stroke-opacity=".6"/><text x="216.5" y="242" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#ffe4e1">iOS</text></g>
+  <text x="532" y="242" text-anchor="end" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="10.5" letter-spacing=".5" fill="#f3cfcd">PRIVATE REPO</text>
 </g>
 <rect x="1" y="1" width="558" height="278" rx="17" fill="none" stroke="url(#bd)" stroke-width="2"/>
 </svg>

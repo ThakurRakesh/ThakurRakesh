@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="280" viewBox="0 0 560 280" role="img" aria-label="ExamTrail — Govt exam prep — 20k questions per exam, mocks, tricks, 13 languages">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="280" viewBox="0 0 560 280" role="img" aria-label="ExamTrail — Govt exam prep: 20k questions per exam, mocks, tricks, 13 languages">
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#151b3b"/></linearGradient>
-  <linearGradient id="g2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14030a"/><stop offset=".55" stop-color="#3a0714"/><stop offset="1" stop-color="#6d0f22"/></linearGradient>
+  <linearGradient id="g2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff4438"/><stop offset="1" stop-color="#ffb25e"/></linearGradient>
   <linearGradient id="bd" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#2563eb"><animate attributeName="stop-color" values="#2563eb;#f97316;#2563eb" dur="6s" repeatCount="indefinite"/></stop>
-    <stop offset="1" stop-color="#f97316"><animate attributeName="stop-color" values="#f97316;#2563eb;#f97316" dur="6s" repeatCount="indefinite"/></stop>
+    <stop offset="0" stop-color="#ff4438"><animate attributeName="stop-color" values="#ff4438;#ffb25e;#ff4438" dur="6s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#ffb25e"><animate attributeName="stop-color" values="#ffb25e;#ff4438;#ffb25e" dur="6s" repeatCount="indefinite"/></stop>
   </linearGradient>
-  <radialGradient id="glow"><stop offset="0" stop-color="#2563eb" stop-opacity=".45"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
-  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f97316" stop-opacity="0"/><stop offset="1" stop-color="#f97316" stop-opacity=".55"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#ff4438" stop-opacity=".45"/><stop offset="1" stop-color="#ff4438" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb25e" stop-opacity="0"/><stop offset="1" stop-color="#ffb25e" stop-opacity=".55"/></linearGradient>
   <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
   <clipPath id="clip"><rect width="560" height="280" rx="18"/></clipPath>
   <style>
     .in   { animation: in .9s ease-out backwards; }
-    @keyframes in { from { opacity:0; transform: translateY(10px); } }
+    @keyframes in { from { transform: translateY(10px); } }
     .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
     @keyframes pulse { 0%,100% { opacity:.55; transform: scale(.9); } 50% { opacity:1; transform: scale(1.12); } }
     .spin { animation: spin 3s linear infinite; transform-origin: 462px 128px; }
@@ -47,23 +47,26 @@
     @keyframes scan { from { transform: translateY(-80px); } to { transform: translateY(280px); } }
     .live { animation: blink 1.4s ease-in-out infinite; }
     @keyframes blink { 50% { opacity:.25; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
 </defs>
 <g clip-path="url(#clip)">
   <rect width="560" height="280" fill="url(#bg)"/>
   <circle cx="462" cy="128" r="150" fill="url(#glow)"/>
-  <g><rect x="384" y="153" width="18" height="50" rx="4" fill="url(#g2)" class="grow" style="animation-delay:0.00s"/><rect x="412" y="123" width="18" height="80" rx="4" fill="url(#g2)" class="grow" style="animation-delay:0.15s"/><rect x="440" y="141" width="18" height="62" rx="4" fill="url(#g2)" class="grow" style="animation-delay:0.30s"/><rect x="468" y="93" width="18" height="110" rx="4" fill="url(#g2)" class="grow" style="animation-delay:0.45s"/><rect x="496" y="113" width="18" height="90" rx="4" fill="url(#g2)" class="grow" style="animation-delay:0.60s"/><rect x="524" y="68" width="18" height="135" rx="4" fill="url(#g2)" class="grow" style="animation-delay:0.75s"/><polyline points="393,146 421,116 449,134 477,86 505,106 533,61" fill="none" stroke="#f97316" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="400" class="draw"/></g>
+  <path d="M0 280 L0 214 L70 176 L128 208 L205 160 L290 216 L372 178 L450 222 L560 170 L560 280 Z" fill="#14030a" fill-opacity=".45"/>
+  <g><rect x="384" y="153" width="18" height="50" rx="4" fill="url(#g2)" class="grow" style="animation-delay:0.00s"/><rect x="412" y="123" width="18" height="80" rx="4" fill="url(#g2)" class="grow" style="animation-delay:0.15s"/><rect x="440" y="141" width="18" height="62" rx="4" fill="url(#g2)" class="grow" style="animation-delay:0.30s"/><rect x="468" y="93" width="18" height="110" rx="4" fill="url(#g2)" class="grow" style="animation-delay:0.45s"/><rect x="496" y="113" width="18" height="90" rx="4" fill="url(#g2)" class="grow" style="animation-delay:0.60s"/><rect x="524" y="68" width="18" height="135" rx="4" fill="url(#g2)" class="grow" style="animation-delay:0.75s"/><polyline points="393,146 421,116 449,134 477,86 505,106 533,61" fill="none" stroke="#ffb25e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="400" class="draw"/></g>
   <rect class="scan" x="0" y="0" width="560" height="80" fill="url(#scan)"/>
   <g class="in">
-    <rect x="28" y="28" width="136" height="22" rx="11" fill="#2563eb" fill-opacity=".18" stroke="#2563eb" stroke-opacity=".7"/>
-    <circle cx="40" cy="39" r="4" fill="#2563eb" class="live"/>
-    <text x="50" y="43" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#2563eb" letter-spacing=".5">IN DEVELOPMENT</text>
+    <rect x="28" y="28" width="136" height="22" rx="11" fill="#ffb25e" fill-opacity=".18" stroke="#ffb25e" stroke-opacity=".7"/>
+    <circle cx="40" cy="39" r="4" fill="#ffb25e" class="live"/>
+    <text x="50" y="43" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#ffb25e" letter-spacing=".5">IN DEVELOPMENT</text>
   </g>
   <g class="in" style="animation-delay:.2s">
-    <text x="28" y="105" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#fff">🚆 ExamTrail</text>
+    <text x="28" y="105" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#fff">🚆 ExamTrail</text>
   </g>
-  <g class="in" style="animation-delay:.4s"><text x="28" y="150" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14.5" fill="#cbd5e1">Govt exam prep — 20k questions per</text><text x="28" y="172" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14.5" fill="#cbd5e1">exam, mocks, tricks, 13 languages</text></g>
-  <g class="in" style="animation-delay:.6s"><rect x="28" y="226" width="44" height="24" rx="12" fill="#2563eb" fill-opacity=".18" stroke="#2563eb" stroke-opacity=".6"/><text x="50.0" y="242" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#e2e8f0">MAUI</text><rect x="80" y="226" width="65" height="24" rx="12" fill="#2563eb" fill-opacity=".18" stroke="#2563eb" stroke-opacity=".6"/><text x="112.5" y="242" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#e2e8f0">Android</text><rect x="153" y="226" width="65" height="24" rx="12" fill="#2563eb" fill-opacity=".18" stroke="#2563eb" stroke-opacity=".6"/><text x="185.5" y="242" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#e2e8f0">Offline</text></g>
+  <g class="in" style="animation-delay:.4s"><text x="28" y="150" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14.5" fill="#f3cfcd">Govt exam prep: 20k questions per</text><text x="28" y="172" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14.5" fill="#f3cfcd">exam, mocks, tricks, 13 languages</text></g>
+  <g class="in" style="animation-delay:.6s"><rect x="28" y="226" width="44" height="24" rx="12" fill="#ff4438" fill-opacity=".18" stroke="#ff4438" stroke-opacity=".6"/><text x="50.0" y="242" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#ffe4e1">MAUI</text><rect x="80" y="226" width="65" height="24" rx="12" fill="#ff4438" fill-opacity=".18" stroke="#ff4438" stroke-opacity=".6"/><text x="112.5" y="242" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#ffe4e1">Android</text><rect x="153" y="226" width="65" height="24" rx="12" fill="#ff4438" fill-opacity=".18" stroke="#ff4438" stroke-opacity=".6"/><text x="185.5" y="242" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#ffe4e1">Offline</text></g>
+  <text x="532" y="242" text-anchor="end" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="10.5" letter-spacing=".5" fill="#f3cfcd">PRIVATE REPO</text>
 </g>
 <rect x="1" y="1" width="558" height="278" rx="17" fill="none" stroke="url(#bd)" stroke-width="2"/>
 </svg>
