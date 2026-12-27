@@ -250,6 +250,8 @@ public sealed class RakeshKumar : SeniorEngineer
 
 <div align="center">
 
+<img src="./assets/pull-requests.svg" width="100%" alt="140 pull requests across 26 repos: 122 merged, 17 closed, 1 open, as of 27 Dec 2026"/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThakurRakesh/ThakurRakesh/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThakurRakesh/ThakurRakesh/output/github-snake.svg"/>
@@ -264,7 +266,7 @@ public sealed class RakeshKumar : SeniorEngineer
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ThakurRakesh&bg_color=22050D&color=FFE4E1&line=FF4D5E&point=FFB25E&area=true&area_color=FF4D5E&hide_border=true" alt="Contribution graph" width="100%"/>
 
-<sub>Graphs refresh automatically every day.</sub>
+<sub>Contribution graphs refresh every day. The pull request card shows the date it was last updated.</sub>
 
 </div>
 
