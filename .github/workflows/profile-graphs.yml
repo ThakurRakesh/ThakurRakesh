@@ -1,14 +1,14 @@
 name: Profile live graphs
 
 # Regenerates the animated contribution snake and the 3D contribution chart
-# every day and publishes them to the `output` branch used by README.md.
+# and the activity card every 30 minutes and publishes them to the `output` branch used by README.md.
 on:
   schedule:
-    - cron: "17 0 * * *"
+    - cron: "17,47 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/profile-graphs.yml", "tools/crimson-3d.json"]
+    paths: [".github/workflows/profile-graphs.yml", "tools/crimson-3d.json", "tools/sync_stats.py", "tools/stats.json"]
 
 permissions:
   contents: write
@@ -39,10 +39,18 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: ./tools/crimson-3d.json
 
+      - name: Activity card (contributions, commits, pull requests)
+        # PROFILE_TOKEN is a read-only token. Only this in-house step receives it.
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: python3 tools/sync_stats.py activity.svg
+
       - name: Collect graphs
         # dist/ is created by the snake container as root, so gather into a fresh folder
         run: |
           mkdir -p site/3d
+          cp activity.svg site/
           cp dist/*.svg site/
           cp profile-3d-contrib/*.svg site/3d/
           ls -R site

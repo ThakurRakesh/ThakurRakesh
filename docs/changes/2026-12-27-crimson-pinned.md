@@ -8,7 +8,7 @@
 - Cards show "Private repo" or "Public repo". Only public repos have links, so visitors do not get 404 pages.
 - Badges, stats, snake and 3D chart use crimson colours (`tools/crimson-3d.json`).
 - Removed three stats images that no longer load (trophies, GitHub stats, top languages) and the profile summary card, which cannot use crimson.
-- Added a pull request card (`tools/gen_pr_card.py`, numbers in `tools/pr-stats.json`). It holds totals only, with no private repo names.
+- Added a live activity card (`tools/sync_stats.py`): contributions, commits and pull requests. The workflow refreshes it every 30 minutes. The optional read-only secret `PROFILE_TOKEN` lets it count private repos. Without it, commits and pull requests use `tools/stats.json`. Totals only, no private repo names.
 
 ## Flow
 ```mermaid
