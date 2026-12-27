@@ -12,7 +12,7 @@
 - Removed the 3D contribution chart, the streak card and the contribution line graph, with their workflow step and `tools/crimson-3d.json`.
 - Rewrote About Me: short introduction, certification, industries, current work. The tool lists stay in Tech Stack only.
 - Added Certifications: three Anthropic badges that link to Credly.
-- About Me code block is now a crimson code window (`tools/gen_about.py`) with all three certifications.
+- About Me code block replaced by six animated blocks and a sliding industries strip (`tools/gen_about.py`). The old bullet list is now inside the blocks.
 
 ## Flow
 ```mermaid

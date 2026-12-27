@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270" role="img" aria-label="Security: Encrypted. AES-256-GCM, JWT/JWE, 2FA, plus ML-KEM and ML-DSA">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14030a"/><stop offset=".55" stop-color="#3a0714"/><stop offset="1" stop-color="#6d0f22"/></linearGradient>
+<clipPath id="c"><rect width="600" height="270" rx="20"/></clipPath><style>
+.grow{animation:grow 3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom}@keyframes grow{from{transform:scaleY(.55)}}
+.spin{animation:spin 24s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pulse{50%{transform:scale(1.25)}}
+.lift{animation:lift 3.6s ease-in-out infinite}@keyframes lift{50%{transform:translateY(-10px)}}
+.ring{animation:ring 3.6s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes ring{from{transform:scale(.6);opacity:.9}to{transform:scale(1.4);opacity:0}}
+.flow{stroke-dasharray:5 7;animation:flow 1.6s linear infinite}@keyframes flow{to{stroke-dashoffset:-24}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<g clip-path="url(#c)" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif"><rect width="600" height="270" fill="url(#bg)"/><circle class="ring" style="animation-delay:-0.0s" cx="480" cy="135" r="62" fill="none" stroke="#ff4d5e" stroke-width="3"/><circle class="ring" style="animation-delay:-1.2s" cx="480" cy="135" r="62" fill="none" stroke="#ff4d5e" stroke-width="3"/><circle class="ring" style="animation-delay:-2.4s" cx="480" cy="135" r="62" fill="none" stroke="#ff4d5e" stroke-width="3"/><path d="M480 77 L528 95 V139 C528 169 504 187 480 197 C456 187 432 169 432 139 V95 Z" fill="#ff4d5e"/><rect x="460" y="129" width="40" height="32" rx="6" fill="#14030a"/><path d="M468 129 v-10 a12 12 0 0 1 24 0 v10" fill="none" stroke="#14030a" stroke-width="7"/><circle class="pulse" cx="480" cy="145" r="5" fill="#ffc857"/><text x="34" y="62" font-size="22" font-weight="600" fill="#ffc9a3">Security</text><text x="32" y="130" font-size="46" font-weight="800" fill="#fff">Encrypted</text><text x="34" y="178" font-size="21" fill="#f3cfcd">AES-256-GCM, JWT/JWE, 2FA,</text><text x="34" y="208" font-size="21" fill="#f3cfcd">plus ML-KEM and ML-DSA</text></g>
+<rect x="1.5" y="1.5" width="597" height="267" rx="19" fill="none" stroke="#dc143c" stroke-width="3"/></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270" role="img" aria-label="Certified by Anthropic: 3 badges. Claude Certified Architect, Developer and Associate">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14030a"/><stop offset=".55" stop-color="#3a0714"/><stop offset="1" stop-color="#6d0f22"/></linearGradient>
+<clipPath id="c"><rect width="600" height="270" rx="20"/></clipPath><style>
+.grow{animation:grow 3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom}@keyframes grow{from{transform:scaleY(.55)}}
+.spin{animation:spin 24s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pulse{50%{transform:scale(1.25)}}
+.lift{animation:lift 3.6s ease-in-out infinite}@keyframes lift{50%{transform:translateY(-10px)}}
+.ring{animation:ring 3.6s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes ring{from{transform:scale(.6);opacity:.9}to{transform:scale(1.4);opacity:0}}
+.flow{stroke-dasharray:5 7;animation:flow 1.6s linear infinite}@keyframes flow{to{stroke-dashoffset:-24}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<g clip-path="url(#c)" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif"><rect width="600" height="270" fill="url(#bg)"/><polygon class="spin" points="544.0,135.0 552.6,149.4 539.1,159.5 541.5,176.1 525.3,180.3 521.1,196.5 504.5,194.1 494.4,207.6 480.0,199.0 465.6,207.6 455.5,194.1 438.9,196.5 434.7,180.3 418.5,176.1 420.9,159.5 407.4,149.4 416.0,135.0 407.4,120.6 420.9,110.5 418.5,93.9 434.7,89.7 438.9,73.5 455.5,75.9 465.6,62.4 480.0,71.0 494.4,62.4 504.5,75.9 521.1,73.5 525.3,89.7 541.5,93.9 539.1,110.5 552.6,120.6" fill="#ff4d5e"/><circle cx="480" cy="135" r="50" fill="#14030a"/><path class="pulse" d="M458 137 l15 16 l30 -34" fill="none" stroke="#ffc857" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="34" y="62" font-size="22" font-weight="600" fill="#ffc9a3">Certified by Anthropic</text><text x="32" y="130" font-size="46" font-weight="800" fill="#fff">3 badges</text><text x="34" y="178" font-size="21" fill="#f3cfcd">Claude Certified Architect,</text><text x="34" y="208" font-size="21" fill="#f3cfcd">Developer and Associate</text></g>
+<rect x="1.5" y="1.5" width="597" height="267" rx="19" fill="none" stroke="#dc143c" stroke-width="3"/></svg>

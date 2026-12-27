@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270" role="img" aria-label="Architecture: Built to scale. Clean Architecture, DDD, CQRS, microservices and SignalR">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14030a"/><stop offset=".55" stop-color="#3a0714"/><stop offset="1" stop-color="#6d0f22"/></linearGradient>
+<clipPath id="c"><rect width="600" height="270" rx="20"/></clipPath><style>
+.grow{animation:grow 3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom}@keyframes grow{from{transform:scaleY(.55)}}
+.spin{animation:spin 24s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pulse{50%{transform:scale(1.25)}}
+.lift{animation:lift 3.6s ease-in-out infinite}@keyframes lift{50%{transform:translateY(-10px)}}
+.ring{animation:ring 3.6s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes ring{from{transform:scale(.6);opacity:.9}to{transform:scale(1.4);opacity:0}}
+.flow{stroke-dasharray:5 7;animation:flow 1.6s linear infinite}@keyframes flow{to{stroke-dashoffset:-24}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<g clip-path="url(#c)" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif"><rect width="600" height="270" fill="url(#bg)"/><g class="lift" style="animation-delay:0.00s"><path d="M480 153 L558 183 L480 213 L402 183 Z" fill="#7a1024" stroke="#14030a" stroke-width="3"/></g><g class="lift" style="animation-delay:0.25s"><path d="M480 123 L558 153 L480 183 L402 153 Z" fill="#c21f3a" stroke="#14030a" stroke-width="3"/></g><g class="lift" style="animation-delay:0.50s"><path d="M480 93 L558 123 L480 153 L402 123 Z" fill="#ff4d5e" stroke="#14030a" stroke-width="3"/></g><g class="lift" style="animation-delay:0.75s"><path d="M480 63 L558 93 L480 123 L402 93 Z" fill="#ffc857" stroke="#14030a" stroke-width="3"/></g><text x="34" y="62" font-size="22" font-weight="600" fill="#ffc9a3">Architecture</text><text x="32" y="130" font-size="46" font-weight="800" fill="#fff">Built to scale</text><text x="34" y="178" font-size="21" fill="#f3cfcd">Clean Architecture, DDD, CQRS,</text><text x="34" y="208" font-size="21" fill="#f3cfcd">microservices and SignalR</text></g>
+<rect x="1.5" y="1.5" width="597" height="267" rx="19" fill="none" stroke="#dc143c" stroke-width="3"/></svg>

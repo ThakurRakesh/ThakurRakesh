@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270" role="img" aria-label="Experience: 8+ years. Enterprise .NET, from database to front end, and leading teams">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14030a"/><stop offset=".55" stop-color="#3a0714"/><stop offset="1" stop-color="#6d0f22"/></linearGradient>
+<clipPath id="c"><rect width="600" height="270" rx="20"/></clipPath><style>
+.grow{animation:grow 3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom}@keyframes grow{from{transform:scaleY(.55)}}
+.spin{animation:spin 24s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pulse{50%{transform:scale(1.25)}}
+.lift{animation:lift 3.6s ease-in-out infinite}@keyframes lift{50%{transform:translateY(-10px)}}
+.ring{animation:ring 3.6s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes ring{from{transform:scale(.6);opacity:.9}to{transform:scale(1.4);opacity:0}}
+.flow{stroke-dasharray:5 7;animation:flow 1.6s linear infinite}@keyframes flow{to{stroke-dashoffset:-24}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<g clip-path="url(#c)" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif"><rect width="600" height="270" fill="url(#bg)"/><rect class="grow" style="animation-delay:-0.0s" x="404" y="161" width="22" height="44" rx="5" fill="#ff4d5e"/><rect class="grow" style="animation-delay:-0.4s" x="436" y="137" width="22" height="68" rx="5" fill="#ff4d5e"/><rect class="grow" style="animation-delay:-0.8s" x="468" y="113" width="22" height="92" rx="5" fill="#ff4d5e"/><rect class="grow" style="animation-delay:-1.2s" x="500" y="89" width="22" height="116" rx="5" fill="#ff4d5e"/><rect class="grow" style="animation-delay:-1.6s" x="532" y="61" width="22" height="144" rx="5" fill="#ffc857"/><text x="34" y="62" font-size="22" font-weight="600" fill="#ffc9a3">Experience</text><text x="32" y="130" font-size="46" font-weight="800" fill="#fff">8+ years</text><text x="34" y="178" font-size="21" fill="#f3cfcd">Enterprise .NET, from database</text><text x="34" y="208" font-size="21" fill="#f3cfcd">to front end, and leading teams</text></g>
+<rect x="1.5" y="1.5" width="597" height="267" rx="19" fill="none" stroke="#dc143c" stroke-width="3"/></svg>

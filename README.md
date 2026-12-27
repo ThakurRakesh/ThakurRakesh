@@ -20,12 +20,16 @@ Hi, I'm Rakesh, a .NET full-stack engineer from India with 8+ years in enterpris
 
 Outside client work, I build my own products: offline AI tools, learning apps, developer platforms and games. They're made to run on the user's own device and keep data there.
 
-<img src="./assets/about.svg" width="100%" alt="Role: Senior .NET Full-Stack Engineer. Experience: 8+ years, including leading teams. Certifications: Claude Certified Architect - Professional, Claude Certified Developer - Foundations, Claude Certified Associate - Foundations. Strengths: ASP.NET Core, Web API, Blazor, .NET MAUI, SQL, Azure, System design, Security. Industries: ERP, Healthcare, Banking, CRM, Pharma, Retail, Education, Travel. BuildingNow: Local LLMs and AI agents, Post-quantum APIs, Learning apps, Cross-platform games. OpenTo: Enterprise .NET, offline AI and secure systems"/>
+<p align="center">
+  <img src="./assets/about/experience.svg" width="400" alt="Experience: 8+ years. Enterprise .NET, from database to front end, and leading teams"/>
+  <img src="./assets/about/certifications.svg" width="400" alt="Certified by Anthropic: 3 badges. Claude Certified Architect, Developer and Associate"/>
+  <img src="./assets/about/architecture.svg" width="400" alt="Architecture: Built to scale. Clean Architecture, DDD, CQRS, microservices and SignalR"/>
+  <img src="./assets/about/security.svg" width="400" alt="Security: Encrypted. AES-256-GCM, JWT/JWE, 2FA, plus ML-KEM and ML-DSA"/>
+  <img src="./assets/about/offline-ai.svg" width="400" alt="Offline AI: Runs locally. Local LLMs, fine-tuning, RAG and scope-locked agents"/>
+  <img src="./assets/about/apps-games.svg" width="400" alt="Apps and games: 21 projects. .NET MAUI and MonoGame, with a game on the Microsoft Store"/>
+</p>
 
-- 🏗️ **Architecture:** Clean Architecture, DDD, CQRS and microservices, with SignalR for real-time features
-- 🔐 **Security:** AES-256-GCM, JWT/JWE and 2FA, plus post-quantum ML-KEM and ML-DSA in [QuantumShield API](#-pinned-projects)
-- 🤖 **Offline AI:** running and fine-tuning local LLMs, RAG, and agents that stay within a set scope
-- 🎮 **Apps and games:** .NET MAUI and MonoGame for Windows and Android, with one game live on the Microsoft Store
+<img src="./assets/about/industries.svg" width="100%" alt="Industries: ERP, Healthcare, Banking, CRM, SaaS, Pharma, Retail, Education, Travel, Inventory"/>
 
 ### 🎖️ Certifications
 
