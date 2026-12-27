@@ -178,6 +178,16 @@ def m_tiles(c1, c2):
     return "".join(s)
 
 
+def m_tunnel(c1, c2, core):
+    """Tunnel rings that rush towards the viewer around a craft."""
+    s = []
+    for i in range(5):
+        s.append(f'<polygon points="{CX - 16},{CY - 9} {CX},{CY - 18} {CX + 16},{CY - 9} {CX + 16},{CY + 9} {CX},{CY + 18} {CX - 16},{CY + 9}" '
+                 f'fill="none" stroke="{c1 if i % 2 else c2}" stroke-width="1.6" class="ripple" style="animation-delay:-{i * .6:.1f}s"/>')
+    s.append(f'<text x="{CX}" y="{CY + 13}" text-anchor="middle" font-size="36" class="bob">{core}</text>')
+    return "".join(s)
+
+
 # ---------------------------------------------------------------- projects
 # Crimson pairs: (main, highlight). Every card stays inside this family.
 CRIMSON, SCARLET = ("#f0284a", "#ff8a7a"), ("#ff4438", "#ffb25e")
@@ -239,6 +249,12 @@ PROJECTS = [
     ("starward-reach", "🚀", "Starward Reach",
      ["3D sci-fi space strategy with", "fleets, crews & living star maps"],
      ["MonoGame", "3D", "Android"], SCARLET, lambda a, b: m_orbit(a, b, "🪐"), "IN DEVELOPMENT", False),
+    ("tunnel-dart-overdrive", "🏁", "Tunnel Dart Overdrive",
+     ["3D tunnel racer: beat the AI or", "race 4 players on local Wi-Fi"],
+     ["3D", "Android", "Windows"], CRIMSON, lambda a, b: m_tunnel(a, b, "🚀"), "IN DEVELOPMENT", False),
+    ("tunnel-dart-iron-ambush", "💥", "Tunnel Dart: Iron Ambush",
+     ["Tunnel combat with AI enemies,", "level bosses & offline LAN co-op"],
+     [".NET MAUI", "Android", "Windows"], ROSE, lambda a, b: m_tunnel(a, b, "🚁"), "IN DEVELOPMENT", False),
     ("skyfire-zerodrop", "🪂", "SkyFire-ZeroDrop",
      ["Battle-royale game with its own", ".NET match server"],
      [".NET 10", "MAUI", "SQLite"], EMBER, lambda a, b: m_particles(a, b, "🪂"), "EARLY ALPHA", False),

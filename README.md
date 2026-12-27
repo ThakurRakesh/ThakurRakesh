@@ -190,11 +190,13 @@ public sealed class RakeshKumar : SeniorEngineer
 <p align="center">
   <img src="./assets/projects/rook-and-roast.svg" width="49%" alt="Rook &amp; Roast: Chess against a self-learning, always-hard AI that roasts your moves."/>
   <img src="./assets/projects/starward-reach.svg" width="49%" alt="Starward Reach: 3D sci-fi space strategy game with fleets, crews and a growing base."/>
+  <img src="./assets/projects/tunnel-dart-overdrive.svg" width="49%" alt="Tunnel Dart Overdrive: 3D tunnel racer: beat the AI, chase your own record, or race up to 4 players on local Wi-Fi."/>
+  <img src="./assets/projects/tunnel-dart-iron-ambush.svg" width="49%" alt="Tunnel Dart: Iron Ambush: Tunnel combat with AI enemies, level bosses, craft upgrades and offline LAN co-op."/>
   <img src="./assets/projects/skyfire-zerodrop.svg" width="49%" alt="SkyFire-ZeroDrop: Battle-royale game with its own .NET match server. Early alpha."/>
 </p>
 
 <details>
-<summary><b>📂 All 19 in one line each</b></summary>
+<summary><b>📂 All 21 in one line each</b></summary>
 <br/>
 
 | Project | What it is |
@@ -217,6 +219,8 @@ public sealed class RakeshKumar : SeniorEngineer
 | Kundali Companion Pro | Offline panchang, kundali, matching, puja vidhi and a Sanskrit pathshala. |
 | Rook & Roast | Chess against a self-learning, always-hard AI that roasts your moves. |
 | Starward Reach | 3D sci-fi space strategy game with fleets, crews and a growing base. |
+| Tunnel Dart Overdrive | 3D tunnel racer: beat the AI, chase your own record, or race up to 4 players on local Wi-Fi. |
+| Tunnel Dart: Iron Ambush | Tunnel combat with AI enemies, level bosses, craft upgrades and offline LAN co-op. |
 | SkyFire-ZeroDrop | Battle-royale game with its own .NET match server. Early alpha. |
 
 </details>
@@ -240,12 +244,6 @@ public sealed class RakeshKumar : SeniorEngineer
 - 🌐 Shipped cross-platform apps to **Windows, Android & iOS** from a single .NET codebase
 - 🤖 Built a fully **offline AI stack** — local model training, RAG and scope-locked agents with zero cloud dependency
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ThakurRakesh&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies"/>
-
-</div>
-
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
 ## 📊 Live GitHub Activity
@@ -260,12 +258,9 @@ public sealed class RakeshKumar : SeniorEngineer
 
 <img src="https://raw.githubusercontent.com/ThakurRakesh/ThakurRakesh/output/3d/profile-crimson.svg" alt="3D contribution chart" width="100%"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ThakurRakesh&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true&bg_color=22050D&title_color=FF4D5E&icon_color=FFB25E" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThakurRakesh&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=22050D&title_color=FF4D5E" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=ThakurRakesh&theme=radical&hide_border=true&background=22050D&ring=FF4D5E&fire=FFB25E&currStreakLabel=FFB25E" alt="Streak stats" width="70%"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ThakurRakesh&theme=radical" alt="Profile summary" width="100%"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ThakurRakesh&bg_color=22050D&color=FFE4E1&line=FF4D5E&point=FFB25E&area=true&area_color=FF4D5E&hide_border=true" alt="Contribution graph" width="100%"/>
 

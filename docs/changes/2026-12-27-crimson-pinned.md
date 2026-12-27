@@ -2,11 +2,12 @@
 
 ## Change
 - New crimson banner, divider and footer from `tools/gen_banner.py`: a sun behind mountain ridges with rising embers.
-- `tools/gen_cards.py` now makes 19 crimson cards, for the pinned apps only. Cards of other apps are deleted.
-- New cards: DevForge Studio, MasterDomains, QuantumShield API, GitHaven, HomeDrive, PDF Fillable, TV Launcher, SkyFire-ZeroDrop.
+- `tools/gen_cards.py` now makes 21 crimson cards, for the pinned apps only. Cards of other apps are deleted.
+- New cards: DevForge Studio, MasterDomains, QuantumShield API, GitHaven, HomeDrive, PDF Fillable, TV Launcher, SkyFire-ZeroDrop, Tunnel Dart Overdrive, Tunnel Dart: Iron Ambush.
 - Renamed: OrbiQ Studio Player is now OrbiQ LiveTV Player. MyPanditG is now Kundali Companion Pro.
 - Cards show "Private repo" or "Public repo". Only public repos have links, so visitors do not get 404 pages.
 - Badges, stats, snake and 3D chart use crimson colours (`tools/crimson-3d.json`).
+- Removed three stats images that no longer load (trophies, GitHub stats, top languages) and the profile summary card, which cannot use crimson.
 
 ## Flow
 ```mermaid
