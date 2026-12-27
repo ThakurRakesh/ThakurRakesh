@@ -20,20 +20,7 @@ Hi, I'm Rakesh, a .NET full-stack engineer from India with 8+ years in enterpris
 
 Outside client work, I build my own products: offline AI tools, learning apps, developer platforms and games. They're made to run on the user's own device and keep data there.
 
-```csharp
-public sealed class RakeshKumar : SeniorEngineer
-{
-    public string   Role          => "Senior .NET Full-Stack Engineer";
-    public string   Experience    => "8+ years, including leading teams";
-    public string   Certification => "Claude Certified Architect - Professional (Anthropic)";
-
-    public string[] Strengths     => [ "ASP.NET Core", "Web API", "SQL", "Azure", "System design", "Security" ];
-    public string[] Industries    => [ "ERP", "Healthcare", "Banking", "Pharma", "Retail", "Education", "Travel" ];
-
-    public string[] BuildingNow   => [ "Local LLMs and AI agents", "Post-quantum APIs", "Cross-platform .NET MAUI apps" ];
-    public string   OpenTo        => "Architecture, enterprise .NET, offline AI and secure systems";
-}
-```
+<img src="./assets/about.svg" width="100%" alt="Role: Senior .NET Full-Stack Engineer. Experience: 8+ years, including leading teams. Certifications: Claude Certified Architect - Professional, Claude Certified Developer - Foundations, Claude Certified Associate - Foundations. Strengths: ASP.NET Core, Web API, Blazor, .NET MAUI, SQL, Azure, System design, Security. Industries: ERP, Healthcare, Banking, CRM, Pharma, Retail, Education, Travel. BuildingNow: Local LLMs and AI agents, Post-quantum APIs, Learning apps, Cross-platform games. OpenTo: Enterprise .NET, offline AI and secure systems"/>
 
 - 🏗️ **Architecture:** Clean Architecture, DDD, CQRS and microservices, with SignalR for real-time features
 - 🔐 **Security:** AES-256-GCM, JWT/JWE and 2FA, plus post-quantum ML-KEM and ML-DSA in [QuantumShield API](#-pinned-projects)
