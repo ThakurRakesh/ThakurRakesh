@@ -16,28 +16,29 @@
 
 ## 👨‍💻 About Me
 
+Hi, I'm Rakesh, a .NET full-stack engineer from India with 8+ years in enterprise software. I've built and led work on ERP, healthcare, banking, CRM and SaaS systems, from the database and Web API through to the React, Angular or Blazor front end.
+
+Outside client work, I build my own products: offline AI tools, learning apps, developer platforms and games. They're made to run on the user's own device and keep data there.
+
 ```csharp
 public sealed class RakeshKumar : SeniorEngineer
 {
-    public string   Role       => "Senior .NET Full-Stack Engineer";
-    public int      Experience => 8; // years and counting
+    public string   Role          => "Senior .NET Full-Stack Engineer";
+    public string   Experience    => "8+ years, including leading teams";
+    public string   Certification => "Claude Certified Architect, Professional (Anthropic, 2026)";
 
-    public string[] Core       => [ "C#", "ASP.NET Core", "Web API", "Blazor", ".NET MAUI", "EF Core", "SignalR" ];
-    public string[] Data       => [ "SQL Server", "PostgreSQL", "MySQL", "MongoDB", "Redis", "SQLite" ];
-    public string[] Frontend   => [ "React", "Angular", "TypeScript", "MudBlazor", "DevExpress" ];
-    public string[] Cloud      => [ "Azure", "Key Vault", "Blob Storage", "Docker", "Kubernetes", "CI/CD" ];
-    public string[] AI         => [ "Ollama", "Local LLMs", "RAG", "LoRA / QLoRA", "AI Agents", "Python" ];
-    public string[] Domains    => [ "ERP", "Healthcare", "SaaS / PaaS", "Banking", "CRM", "Inventory", "Nursing Mgmt" ];
+    public string[] Strengths     => [ "ASP.NET Core", "Web API", "SQL", "Azure", "System design", "Security" ];
+    public string[] Industries    => [ "ERP", "Healthcare", "Banking", "Pharma", "Retail", "Education", "Travel" ];
 
-    public string   Focus      => "Offline-first apps, local LLMs & AI agents, secure-by-default design";
-    public string   Leadership => "Team lead · technical ownership across the full SDLC";
+    public string[] BuildingNow   => [ "Local LLMs and AI agents", "Post-quantum APIs", "Cross-platform .NET MAUI apps" ];
+    public string   OpenTo        => "Architecture, enterprise .NET, offline AI and secure systems";
 }
 ```
 
-- 🏗️ Architect at heart — **Clean Architecture, DDD, CQRS, microservices**, real-time with **SignalR**
-- 🔐 Security-first — **AES-256-GCM** encryption, JWT/JWE, 2FA/OTP, signed binaries & integrity checks
-- 🤖 Building **offline AI**: model training, local LLMs, RAG, scope-locked agents that never leave their lane
-- 🎮 Ships games & consumer apps in **.NET MAUI / MonoGame / Stride** for Windows, Android & iOS
+- 🏗️ **Architecture:** Clean Architecture, DDD, CQRS and microservices, with SignalR for real-time features
+- 🔐 **Security:** AES-256-GCM, JWT/JWE and 2FA, plus post-quantum ML-KEM and ML-DSA in [QuantumShield API](#-pinned-projects)
+- 🤖 **Offline AI:** running and fine-tuning local LLMs, RAG, and agents that stay within a set scope
+- 🎮 **Apps and games:** .NET MAUI and MonoGame for Windows and Android, with one game live on the Microsoft Store
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
