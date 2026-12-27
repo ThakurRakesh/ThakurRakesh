@@ -25,7 +25,7 @@ public sealed class RakeshKumar : SeniorEngineer
 {
     public string   Role          => "Senior .NET Full-Stack Engineer";
     public string   Experience    => "8+ years, including leading teams";
-    public string   Certification => "Claude Certified Architect, Professional (Anthropic, 2026)";
+    public string   Certification => "Claude Certified Architect - Professional (Anthropic)";
 
     public string[] Strengths     => [ "ASP.NET Core", "Web API", "SQL", "Azure", "System design", "Security" ];
     public string[] Industries    => [ "ERP", "Healthcare", "Banking", "Pharma", "Retail", "Education", "Travel" ];
@@ -39,6 +39,27 @@ public sealed class RakeshKumar : SeniorEngineer
 - 🔐 **Security:** AES-256-GCM, JWT/JWE and 2FA, plus post-quantum ML-KEM and ML-DSA in [QuantumShield API](#-pinned-projects)
 - 🤖 **Offline AI:** running and fine-tuning local LLMs, RAG, and agents that stay within a set scope
 - 🎮 **Apps and games:** .NET MAUI and MonoGame for Windows and Android, with one game live on the Microsoft Store
+
+### 🎖️ Certifications
+
+Issued by Anthropic.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://www.credly.com/badges/e81de854-ea67-40d0-b1ec-7d06fb5fefbb/public_url"><img src="https://images.credly.com/images/7583afbc-4aab-4c7d-8af4-d9af72786ab3/linkedin_thumb_blob" width="150" alt="Claude Certified Architect - Professional badge"/></a><br/>
+      <b>Claude Certified Architect</b><br/>Professional<br/><a href="https://www.credly.com/badges/e81de854-ea67-40d0-b1ec-7d06fb5fefbb/public_url">Verify on Credly</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.credly.com/badges/de94a90b-70b1-4e39-bed0-40441f9473bd/public_url"><img src="https://images.credly.com/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/linkedin_thumb_blob" width="150" alt="Claude Certified Developer - Foundations badge"/></a><br/>
+      <b>Claude Certified Developer</b><br/>Foundations<br/><a href="https://www.credly.com/badges/de94a90b-70b1-4e39-bed0-40441f9473bd/public_url">Verify on Credly</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.credly.com/badges/d8513ee8-d284-4db3-b4d8-fb18e64af468/public_url"><img src="https://images.credly.com/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/linkedin_thumb_blob" width="150" alt="Claude Certified Associate - Foundations badge"/></a><br/>
+      <b>Claude Certified Associate</b><br/>Foundations<br/><a href="https://www.credly.com/badges/d8513ee8-d284-4db3-b4d8-fb18e64af468/public_url">Verify on Credly</a>
+    </td>
+  </tr>
+</table>
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 

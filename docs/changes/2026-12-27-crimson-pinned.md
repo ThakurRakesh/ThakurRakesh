@@ -11,6 +11,7 @@
 - Added a live activity card (`tools/sync_stats.py`): contributions, commits and pull requests. The workflow refreshes it every 30 minutes. The optional read-only secret `PROFILE_TOKEN` lets it count private repos. Without it, commits and pull requests use `tools/stats.json`. Totals only, no private repo names.
 - Removed the 3D contribution chart, the streak card and the contribution line graph, with their workflow step and `tools/crimson-3d.json`.
 - Rewrote About Me: short introduction, certification, industries, current work. The tool lists stay in Tech Stack only.
+- Added Certifications: three Anthropic badges that link to Credly.
 
 ## Flow
 ```mermaid
