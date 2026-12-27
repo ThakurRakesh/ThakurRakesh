@@ -258,8 +258,6 @@ public sealed class RakeshKumar : SeniorEngineer
   <img src="https://raw.githubusercontent.com/ThakurRakesh/ThakurRakesh/output/github-snake-dark.svg" alt="Contribution snake" width="100%"/>
 </picture>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ThakurRakesh&bg_color=22050D&color=FFE4E1&line=FF4D5E&point=FFB25E&area=true&area_color=FF4D5E&hide_border=true" alt="Contribution graph" width="100%"/>
-
 <sub>Synced with GitHub about every 30 minutes.</sub>
 
 </div>
