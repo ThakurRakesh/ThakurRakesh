@@ -168,7 +168,7 @@ Issued by Anthropic.
   <img src="./assets/projects/ai-interview-coach.svg" width="49%" alt="AI Interview Coach: Mock interviews where an AI panel plays a senior developer, with live proctoring and offline compilers."/>
   <img src="./assets/projects/offline-agent-platform.svg" width="49%" alt="Offline Agent Platform: Fully offline multi-agent platform with RAG over any database."/>
   <img src="./assets/projects/llm-forge.svg" width="49%" alt="LLM Forge: Runs and fine-tunes local LLMs on Android and Windows."/>
-  <a href="https://github.com/ThakurRakesh/Blackchamber-X"><img src="./assets/projects/blackchamber-x.svg" width="49%" alt="Blackchamber-X: Air-gapped LLM studio and agent platform with clearance-based access control."/></a>
+  <a href="https://github.com/ThakurRakesh/Secure AI Studio"><img src="./assets/projects/blackchamber-x.svg" width="49%" alt="Secure AI Studio: Air-gapped LLM studio and agent platform with clearance-based access control."/></a>
 </p>
 
 ### 🎓 Learning
@@ -217,7 +217,7 @@ Issued by Anthropic.
 | AI Interview Coach | Mock interviews where an AI panel plays a senior developer, with live proctoring and offline compilers. |
 | Offline Agent Platform | Fully offline multi-agent platform with RAG over any database. |
 | LLM Forge | Runs and fine-tunes local LLMs on Android and Windows. |
-| [Blackchamber-X](https://github.com/ThakurRakesh/Blackchamber-X) | Air-gapped LLM studio and agent platform with clearance-based access control. |
+| [Secure AI Studio](https://github.com/ThakurRakesh/Secure AI Studio) | Air-gapped LLM studio and agent platform with clearance-based access control. |
 | ExamTrail | Indian government exam prep: 20k questions per exam, mocks, shortcuts and 13 languages. |
 | DevForge Studio | Offline developer training: languages, DSA, system design, mock interviews and AI exam prep. |
 | MasterDomains | Domain knowledge and prompt library across industries, languages and business platforms. |
